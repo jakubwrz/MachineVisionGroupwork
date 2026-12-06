@@ -16,12 +16,11 @@ MAE and RMSE are per-image count errors. Exact is the share of images counted ex
 
 ## Try it in Google Colab
 
-[Apple_Counting_Colab.ipynb](Apple_Counting_Colab.ipynb) downloads this repository, runs both models on the demo images and shows the saved test results. Nothing is trained; the trained weights are in `models/`.
+[Apple_Counting_Colab.ipynb](Apple_Counting_Colab.ipynb) downloads this project folder from GitHub, runs both models on the demo images and shows the saved test results. Nothing is trained; the trained weights are in `models/`.
 
-1. Open the notebook in Colab: https://colab.research.google.com/github/YOUR-USERNAME/YOUR-REPO/blob/main/Apple_Counting_Colab.ipynb
+1. Open the notebook in Colab: https://colab.research.google.com/github/jakubwrz/MachineVisionGroupwork/blob/main/AC_upload/AC/Apple_Counting_Colab.ipynb
 2. Choose Runtime → Change runtime type → T4 GPU. It also runs on a CPU, only more slowly.
-3. In the first code cell, set REPO_URL to this repository.
-4. Choose Runtime → Run all.
+3. Choose Runtime → Run all.
 
 The last code cell can count apples in your own uploaded images. All cells were checked by running them locally.
 
