@@ -1,0 +1,23 @@
+{
+  "orchard": {
+    "dataset1_back_1.png": 31,
+    "dataset2_front_180.png": 4,
+    "dataset4_front_990.png": 51
+  },
+  "patch": {
+    "testset1_1315cluster_5.jpg": 0,
+    "testset1_1360cluster_2.jpg": 0,
+    "testset1_1000cluster_16.jpg": 1,
+    "testset1_1000cluster_6.jpg": 1,
+    "testset1_1015cluster_3.jpg": 2,
+    "testset1_1030cluster_5.jpg": 2,
+    "testset1_1075cluster_12.jpg": 3,
+    "testset1_1245cluster_2.jpg": 3,
+    "testset1_1370cluster_5.jpg": 4,
+    "testset1_1480cluster_8.jpg": 4,
+    "testset1_1515cluster_10.jpg": 5,
+    "testset3_261cluster_11_count0.png": 5,
+    "testset1_1455cluster_9.jpg": 6,
+    "testset1_1570cluster_13.jpg": 6
+  }
+}

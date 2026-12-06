@@ -1,0 +1,17 @@
+{
+  "verified_files": 232,
+  "isolated_archive": true,
+  "device": "cpu",
+  "models": {
+    "default": {
+      "candidate": "baseline_full",
+      "images": 3,
+      "cpu_gpu_count_mismatches": []
+    },
+    "experimental": {
+      "candidate": "s_tiled",
+      "images": 3,
+      "cpu_gpu_count_mismatches": []
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "selection": {
+    "tile_size": 720,
+    "overlap": 0.22,
+    "iou": 0.6,
+    "global_iou": 0.5,
+    "border_margin": 2.0,
+    "edge_ios": 0.8,
+    "max_det": 500,
+    "candidate_confidence": 0.01,
+    "id": "baseline_full",
+    "weights": "runs/detector/weights/best.pt",
+    "inference_mode": "full",
+    "imgsz": 960,
+    "deployment_weights": "runs/detector/weights/best.pt",
+    "weights_sha256": "5dba8339ffdd02d75fae752cd2c24b4cd6a865a24096235977ead33111f624b6",
+    "confidence": 0.35,
+    "promoted": false,
+    "selection_rule": "Frozen optimization_protocol.json; only validation compared",
+    "protocol_sha256": "dc4dde48db3caf1d87f963c2eef508ea2a4b37c0cf7177569b1b99fb08590e05"
+  },
+  "evaluated_ids": [
+    "baseline_full",
+    "s_tiled"
+  ],
+  "warning": "These are previously inspected reused comparison sets, not a new blind test. No post-test retuning."
+}

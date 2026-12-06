@@ -1,0 +1,42 @@
+{
+  "splits": {
+    "train": {
+      "parents": 466,
+      "images": 1398,
+      "full_images": 466,
+      "tiles": 932,
+      "instances_including_overlap": 37572,
+      "full_instances": 16658,
+      "tile_instances_including_overlap": 20914,
+      "groups": [
+        "20150919_174730",
+        "20150921_131234",
+        "20150921_131346",
+        "20150921_131625",
+        "20150921_131833",
+        "20150921_132038"
+      ]
+    },
+    "val": {
+      "parents": 104,
+      "images": 312,
+      "full_images": 104,
+      "tiles": 208,
+      "instances_including_overlap": 9083,
+      "full_instances": 3986,
+      "tile_instances_including_overlap": 5097,
+      "groups": [
+        "20150921_131453",
+        "20150921_132245"
+      ]
+    }
+  },
+  "warnings": [
+    "Only frozen parent train/val images and original instance masks were read; no test image/mask was opened.",
+    "No random split: every full/tile sample inherits the parent split and group.",
+    "Overlapping samples repeat apple instances; summed sample counts are not unique orchard counts.",
+    "Use the original full-image validation set for final tiled-inference model/threshold selection; tiled val mAP is training-time monitoring only.",
+    "Hardlinked full images share source bytes; never edit output images in place.",
+    "Manifest is write-once through this API, SHA256-sealed, and never overwritten; OS-level tampering is detectable, not prevented."
+  ]
+}

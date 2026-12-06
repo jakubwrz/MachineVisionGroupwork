@@ -1,0 +1,23 @@
+# Independent detector/prediction review
+
+Reviewed [detection.py](<apple_counter/detection.py>) and [predict.py](<apple_counter/predict.py>) without modifying either primary module. Added [test_detection.py](<tests/test_detection.py>). Bundled Python command `python -B -m unittest discover -s tests -p test_detection.py -v` completed in 4.011 seconds: **17 tests, 15 passed and 2 expected failures**. CUDA was disabled in the test process; YOLO was mocked; no training, checkpoint evaluation or download occurred. Backend NMS implementation itself was not executed; its parameter contract was tested.
+
+## Confirmed correct in current modules
+
+- [mask_boxes](<apple_counter/detection.py#L24-L29>) uses Pillow, preserving indexed PNG IDs. A synthetic palette PNG with all-black palette colors still gives two correct instance boxes; OpenCV grayscale decoding would erase these IDs. Gapped uint16 IDs, disconnected same-ID pixels, single-pixel instances and empty masks work.
+- [COCO loading](<apple_counter/detection.py#L32-L44>) supports both `filename` and `file_name`, sorts IDs, preserves empty images, and converts supplied xywh to xyxy without adding an extra pixel.
+- [IoU and matching](<apple_counter/detection.py#L58-L80>) use half-open coordinate geometry, threshold IoU >= .5, confidence-ordered one-to-one greedy matching, and count duplicate predictions as false positives. This is explicitly not maximum-cardinality matching and not COCO AP.
+- [Confidence selection](<apple_counter/detection.py#L83-L98>) loads validation only and minimizes count MAE, then RMSE, using fixed .6 NMS and max_det=500. It never reads official-test labels.
+- [Prediction](<apple_counter/predict.py#L17-L29>) forwards selected image size/confidence/NMS to its model and counts returned post-NMS boxes. Output images have indexed names to avoid basename collisions.
+
+## Recommendations
+
+1. **Guard prediction alignment** — [localization_metrics](<apple_counter/detection.py#L66-L80>) silently truncates via `zip` and does not check `prediction['image']` identity. Both behaviors have expected-failure tests. Require equal lengths, corresponding image identities, consistent score/box lengths, and finite coordinates/scores before metrics. Current internally generated predictions preserve order, so this is a robustness defect, not evidence existing results are wrong. If fixed, remove the corresponding `expectedFailure` decorators.
+2. **Bind selected thresholds to checkpoint** — [evaluate](<apple_counter/detection.py#L129-L136>) and [orchard predict](<apple_counter/predict.py#L17-L23>) accept arbitrary weights independently of selection metadata. Store the checkpoint SHA256 and validate it, or explicitly warn/require override. Otherwise a user can unknowingly apply a threshold selected on a different model.
+3. **Do not label localization F1 as AP/mAP** — [localization output](<apple_counter/detection.py#L78-L80>) is a fixed confidence threshold, IoU .5 precision/recall/F1 summary. Official AP requires a separate confidence-ranked evaluator with documented maxDets. Counts can exceed COCO's default maxDets=100 (123 in training), so report that evaluation limit when using COCO.
+4. **Validate the one-class contract** — [run_predictions](<apple_counter/detection.py#L47-L55>) and [orchard predict](<apple_counter/predict.py#L17-L29>) count all returned classes. This is correct for the trained single-apple model, not generic multi-class weights. Validate model class names or apply an explicit apple class filter.
+5. **Exclude prior output from folder inference** — [source enumeration](<apple_counter/predict.py#L12-L15>) recursively includes old annotated predictions if output is nested within source. Reject nested output or exclude that subtree, especially on reruns.
+6. **Threshold boundary reproducibility** — [evaluation](<apple_counter/detection.py#L101-L104>) explicitly uses `>=`, while [prediction](<apple_counter/predict.py#L22-L24>) delegates filtering to the backend, whose comparator may differ. Low-confidence inference followed by the same explicit comparison is the strictest parity strategy. This is a boundary/contract caveat, not an observed real-data discrepancy; mocked tests do not establish backend NMS comparison details.
+7. **Preserve known annotation endpoint differences** — all official COCO boxes exactly match mask max-minus-min extents without +1; internal prepared boxes include all pixels using +1 and keep one-pixel annotations valid. Current loaders correctly respect their respective conventions. This one-pixel benchmark difference belongs in methodology, not an ad hoc rewrite of official labels.
+
+Full archive findings and counting recommendations: [audit_findings.md](<audit_findings.md>).

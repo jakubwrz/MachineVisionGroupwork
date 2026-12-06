@@ -1,0 +1,22 @@
+{
+  "orchard": {
+    "label": "Orchard (YOLO11n)",
+    "weights": "yolo11n_orchard.pt",
+    "weights_sha256": "5dba8339ffdd02d75fae752cd2c24b4cd6a865a24096235977ead33111f624b6",
+    "imgsz": 960,
+    "nms_iou": 0.6,
+    "max_det": 500,
+    "candidate_confidence": 0.01,
+    "confidence": 0.35,
+    "source": "results/optimization/selection.json (baseline_full, validation-selected)"
+  },
+  "patch": {
+    "label": "Patch (YOLO11n-cls, 0-6)",
+    "weights": "yolo11n_cls_patch.pt",
+    "weights_sha256": "a438745c70e58c97ed2b1a5c1631ec38dda29955d3487723ca6b488d60d8fa7d",
+    "imgsz": 96,
+    "decode": "rounded_mean",
+    "tta_hflip": true,
+    "source": "yolo_cls/results/selection.json (validation-selected)"
+  }
+}

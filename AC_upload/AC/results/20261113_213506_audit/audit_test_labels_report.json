@@ -1,0 +1,115 @@
+{
+  "coco_keys": [
+    "info",
+    "images",
+    "licenses",
+    "annotations",
+    "categories"
+  ],
+  "images": 331,
+  "annotations": 12285,
+  "categories": [
+    {
+      "supercategory": "",
+      "id": 0,
+      "name": "apple"
+    }
+  ],
+  "image_example": {
+    "width": 720,
+    "date_captured": "2019-11-01",
+    "license": 0,
+    "flickr_url": "",
+    "filename": "dataset1_back_1.png",
+    "id": 0,
+    "coco_url": "",
+    "height": 1280
+  },
+  "annotation_examples": [
+    {
+      "segmentation": [],
+      "area": 1890.0,
+      "iscrowd": 0,
+      "image_id": 0,
+      "bbox": [
+        301.0,
+        503.0,
+        45.0,
+        42.0
+      ],
+      "category_id": 0,
+      "id": 0
+    },
+    {
+      "segmentation": [],
+      "area": 1512.0,
+      "iscrowd": 0,
+      "image_id": 0,
+      "bbox": [
+        285.0,
+        470.0,
+        36.0,
+        42.0
+      ],
+      "category_id": 0,
+      "id": 1
+    }
+  ],
+  "mapping_type": "dict",
+  "mapping_length": 331,
+  "mapping_examples": [
+    [
+      "dataset3_front_960.png",
+      287
+    ],
+    [
+      "dataset3_front_1230.png",
+      250
+    ],
+    [
+      "dataset2_back_330.png",
+      120
+    ],
+    [
+      "dataset3_front_870.png",
+      283
+    ],
+    [
+      "dataset1_back_661.png",
+      27
+    ]
+  ],
+  "counts": {
+    "min": 1,
+    "max": 88,
+    "mean": 37.11480362537765
+  },
+  "annotation_keys": [
+    "segmentation",
+    "area",
+    "iscrowd",
+    "image_id",
+    "bbox",
+    "category_id",
+    "id"
+  ],
+  "category_histogram": {
+    "0": 12285
+  },
+  "segmentation_types": {
+    "list": 12285
+  },
+  "invalid_xywh_boxes": [],
+  "out_of_bounds": 0,
+  "duplicate_image_ids": 0,
+  "duplicate_annotation_ids": 0,
+  "image_name_set_matches": true,
+  "mapping_matches_images": true,
+  "empty_segmentation_annotations": 12285,
+  "segmentation_count_comparison": {
+    "total_mask_ids": 12285,
+    "count_mismatches": [],
+    "box_equal_extent_max_minus_min_images": 331,
+    "box_equal_extent_max_minus_min_plus1_images": 0
+  }
+}

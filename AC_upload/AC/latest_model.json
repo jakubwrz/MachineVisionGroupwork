@@ -1,0 +1,12 @@
+{
+  "orchard": {
+    "model": "models/20261113_215225_detector/weights/best.pt",
+    "dataset": "datasets/20261113_213340_yolo",
+    "selection": "results/20261115_082319_optimization/selection.json"
+  },
+  "patch": {
+    "model": "models/20261126_193023_yolo11n_cls/weights/best.pt",
+    "dataset": "datasets/20261126_091625_yolo_cls",
+    "selection": "results/20261126_193651_yolo_cls/selection.json"
+  }
+}

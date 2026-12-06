@@ -1,0 +1,48 @@
+{
+  "archive_hashes_verified": 118,
+  "isolated_archive_execution": true,
+  "device": "cpu",
+  "commands": [
+    [
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-v"
+    ],
+    [
+      "-m",
+      "apple_counter.predict",
+      "demo/orchard",
+      "--mode",
+      "orchard",
+      "--device",
+      "cpu",
+      "--out",
+      "smoke/orchard"
+    ],
+    [
+      "-m",
+      "apple_counter.predict",
+      "demo/patch",
+      "--mode",
+      "patch",
+      "--device",
+      "cpu",
+      "--out",
+      "smoke/patch"
+    ]
+  ],
+  "models": {
+    "orchard": {
+      "images_predicted": 3,
+      "cpu_vs_gpu_count_mismatches": []
+    },
+    "patch": {
+      "images_predicted": 14,
+      "cpu_vs_gpu_count_mismatches": []
+    }
+  }
+}

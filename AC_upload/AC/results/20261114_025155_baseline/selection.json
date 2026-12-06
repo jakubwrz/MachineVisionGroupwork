@@ -1,0 +1,226 @@
+{
+  "parameters": {
+    "hue_limit": 30,
+    "min_area": 100,
+    "peak_distance": 14
+  },
+  "train_median": 3,
+  "trials": [
+    {
+      "parameters": {
+        "hue_limit": 30,
+        "min_area": 20,
+        "peak_distance": 6
+      },
+      "mae": 1.886128364389234
+    },
+    {
+      "parameters": {
+        "hue_limit": 30,
+        "min_area": 20,
+        "peak_distance": 10
+      },
+      "mae": 1.5835551611949128
+    },
+    {
+      "parameters": {
+        "hue_limit": 30,
+        "min_area": 20,
+        "peak_distance": 14
+      },
+      "mae": 1.3845016267376515
+    },
+    {
+      "parameters": {
+        "hue_limit": 30,
+        "min_area": 50,
+        "peak_distance": 6
+      },
+      "mae": 1.7923691215616682
+    },
+    {
+      "parameters": {
+        "hue_limit": 30,
+        "min_area": 50,
+        "peak_distance": 10
+      },
+      "mae": 1.4933451641526176
+    },
+    {
+      "parameters": {
+        "hue_limit": 30,
+        "min_area": 50,
+        "peak_distance": 14
+      },
+      "mae": 1.320910973084886
+    },
+    {
+      "parameters": {
+        "hue_limit": 30,
+        "min_area": 100,
+        "peak_distance": 6
+      },
+      "mae": 1.7272996154983733
+    },
+    {
+      "parameters": {
+        "hue_limit": 30,
+        "min_area": 100,
+        "peak_distance": 10
+      },
+      "mae": 1.425022182786158
+    },
+    {
+      "parameters": {
+        "hue_limit": 30,
+        "min_area": 100,
+        "peak_distance": 14
+      },
+      "mae": 1.2664892043774032
+    },
+    {
+      "parameters": {
+        "hue_limit": 42,
+        "min_area": 20,
+        "peak_distance": 6
+      },
+      "mae": 2.4205856255545695
+    },
+    {
+      "parameters": {
+        "hue_limit": 42,
+        "min_area": 20,
+        "peak_distance": 10
+      },
+      "mae": 2.1313220940550135
+    },
+    {
+      "parameters": {
+        "hue_limit": 42,
+        "min_area": 20,
+        "peak_distance": 14
+      },
+      "mae": 1.8994380360839989
+    },
+    {
+      "parameters": {
+        "hue_limit": 42,
+        "min_area": 50,
+        "peak_distance": 6
+      },
+      "mae": 2.344868382135463
+    },
+    {
+      "parameters": {
+        "hue_limit": 42,
+        "min_area": 50,
+        "peak_distance": 10
+      },
+      "mae": 2.0422951789411417
+    },
+    {
+      "parameters": {
+        "hue_limit": 42,
+        "min_area": 50,
+        "peak_distance": 14
+      },
+      "mae": 1.818692694469092
+    },
+    {
+      "parameters": {
+        "hue_limit": 42,
+        "min_area": 100,
+        "peak_distance": 6
+      },
+      "mae": 2.281573498964803
+    },
+    {
+      "parameters": {
+        "hue_limit": 42,
+        "min_area": 100,
+        "peak_distance": 10
+      },
+      "mae": 1.9588879029872819
+    },
+    {
+      "parameters": {
+        "hue_limit": 42,
+        "min_area": 100,
+        "peak_distance": 14
+      },
+      "mae": 1.7403135167110322
+    },
+    {
+      "parameters": {
+        "hue_limit": 55,
+        "min_area": 20,
+        "peak_distance": 6
+      },
+      "mae": 2.5146406388642415
+    },
+    {
+      "parameters": {
+        "hue_limit": 55,
+        "min_area": 20,
+        "peak_distance": 10
+      },
+      "mae": 2.2614611061816032
+    },
+    {
+      "parameters": {
+        "hue_limit": 55,
+        "min_area": 20,
+        "peak_distance": 14
+      },
+      "mae": 2.0349009168884944
+    },
+    {
+      "parameters": {
+        "hue_limit": 55,
+        "min_area": 50,
+        "peak_distance": 6
+      },
+      "mae": 2.4646554273883465
+    },
+    {
+      "parameters": {
+        "hue_limit": 55,
+        "min_area": 50,
+        "peak_distance": 10
+      },
+      "mae": 2.195208518189885
+    },
+    {
+      "parameters": {
+        "hue_limit": 55,
+        "min_area": 50,
+        "peak_distance": 14
+      },
+      "mae": 1.971310263235729
+    },
+    {
+      "parameters": {
+        "hue_limit": 55,
+        "min_area": 100,
+        "peak_distance": 6
+      },
+      "mae": 2.4161490683229814
+    },
+    {
+      "parameters": {
+        "hue_limit": 55,
+        "min_area": 100,
+        "peak_distance": 10
+      },
+      "mae": 2.1259982253771073
+    },
+    {
+      "parameters": {
+        "hue_limit": 55,
+        "min_area": 100,
+        "peak_distance": 14
+      },
+      "mae": 1.9038745933155872
+    }
+  ]
+}

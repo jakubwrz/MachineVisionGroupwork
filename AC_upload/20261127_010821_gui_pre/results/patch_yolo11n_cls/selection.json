@@ -1,0 +1,75 @@
+{
+  "weights": "D:\\AC\\yolo_cls\\runs\\yolo11n_cls\\weights\\best.pt",
+  "weights_sha256": "a438745c70e58c97ed2b1a5c1631ec38dda29955d3487723ca6b488d60d8fa7d",
+  "decode": "rounded_mean",
+  "tta": true,
+  "chosen_on": "cleaned validation (3381) only",
+  "validation_options": {
+    "mode_tta0": {
+      "n_images": 3381,
+      "mae": 0.05560485063590653,
+      "rmse": 0.2762404466824483,
+      "bias": -0.00354924578527063,
+      "exact_accuracy": 0.9526767228630583,
+      "within_one": 0.9934930493936706,
+      "true_total": 10166,
+      "predicted_total": 10154.0,
+      "aggregate_relative_error": 0.0011804052724768838
+    },
+    "median_tta0": {
+      "n_images": 3381,
+      "mae": 0.05471753918958888,
+      "rmse": 0.2713795313658817,
+      "bias": -0.003253475303164744,
+      "exact_accuracy": 0.9529724933451642,
+      "within_one": 0.9937888198757764,
+      "true_total": 10166,
+      "predicted_total": 10155.0,
+      "aggregate_relative_error": 0.0010820381664371434
+    },
+    "rounded_mean_tta0": {
+      "n_images": 3381,
+      "mae": 0.05530908015380065,
+      "rmse": 0.27028745638699886,
+      "bias": -0.003253475303164744,
+      "exact_accuracy": 0.9517894114167406,
+      "within_one": 0.9943803608399882,
+      "true_total": 10166,
+      "predicted_total": 10155.0,
+      "aggregate_relative_error": 0.0010820381664371434
+    },
+    "mode_tta1": {
+      "n_images": 3381,
+      "mae": 0.05028098195800059,
+      "rmse": 0.2630784917335077,
+      "bias": 0.0005915409642117716,
+      "exact_accuracy": 0.9571132800946466,
+      "within_one": 0.9943803608399882,
+      "true_total": 10166,
+      "predicted_total": 10168.0,
+      "aggregate_relative_error": 0.0001967342120794806
+    },
+    "median_tta1": {
+      "n_images": 3381,
+      "mae": 0.050576752440106475,
+      "rmse": 0.2568205940138223,
+      "bias": 0.0014788524105294291,
+      "exact_accuracy": 0.9553386572020113,
+      "within_one": 0.9955634427684117,
+      "true_total": 10166,
+      "predicted_total": 10171.0,
+      "aggregate_relative_error": 0.0004918355301987016
+    },
+    "rounded_mean_tta1": {
+      "n_images": 3381,
+      "mae": 0.049689440993788817,
+      "rmse": 0.24922239313961342,
+      "bias": -0.0005915409642117716,
+      "exact_accuracy": 0.9550428867199053,
+      "within_one": 0.9964507542147294,
+      "true_total": 10166,
+      "predicted_total": 10164.0,
+      "aggregate_relative_error": 0.0001967342120794806
+    }
+  }
+}

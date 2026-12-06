@@ -1,0 +1,9382 @@
+[
+  {
+    "name": "20150919_174151_image11.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 105,
+    "max_id": 105,
+    "contiguous": true,
+    "min_area": 69,
+    "total_area": 41099
+  },
+  {
+    "name": "20150921_131346_image1121.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 14,
+    "max_id": 14,
+    "contiguous": true,
+    "min_area": 170,
+    "total_area": 11556
+  },
+  {
+    "name": "20150921_131234_image546.png",
+    "group": "20150921_131234",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 10,
+    "max_id": 10,
+    "contiguous": true,
+    "min_area": 289,
+    "total_area": 4999
+  },
+  {
+    "name": "20150921_132245_image396.png",
+    "group": "20150921_132245",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 22,
+    "max_id": 22,
+    "contiguous": true,
+    "min_area": 239,
+    "total_area": 10512
+  },
+  {
+    "name": "20150921_131453_image676.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 30,
+    "max_id": 30,
+    "contiguous": true,
+    "min_area": 214,
+    "total_area": 15398
+  },
+  {
+    "name": "20150921_131833_image296.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 43,
+    "max_id": 43,
+    "contiguous": true,
+    "min_area": 156,
+    "total_area": 26862
+  },
+  {
+    "name": "20150921_131453_image1196.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 45,
+    "max_id": 45,
+    "contiguous": true,
+    "min_area": 139,
+    "total_area": 33457
+  },
+  {
+    "name": "20150921_132038_image1241.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 6,
+    "max_id": 6,
+    "contiguous": true,
+    "min_area": 293,
+    "total_area": 4434
+  },
+  {
+    "name": "20150919_174151_image601.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 78,
+    "max_id": 78,
+    "contiguous": true,
+    "min_area": 149,
+    "total_area": 52484
+  },
+  {
+    "name": "20150921_131346_image996.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 5,
+    "max_id": 5,
+    "contiguous": true,
+    "min_area": 127,
+    "total_area": 2658
+  },
+  {
+    "name": "20150919_174151_image181.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 101,
+    "max_id": 101,
+    "contiguous": true,
+    "min_area": 109,
+    "total_area": 62141
+  },
+  {
+    "name": "20150921_131346_image1021.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 5,
+    "max_id": 5,
+    "contiguous": true,
+    "min_area": 83,
+    "total_area": 2507
+  },
+  {
+    "name": "20150921_132038_image6.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 32,
+    "max_id": 32,
+    "contiguous": true,
+    "min_area": 14,
+    "total_area": 14232
+  },
+  {
+    "name": "20150921_131625_image76.png",
+    "group": "20150921_131625",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 40,
+    "max_id": 40,
+    "contiguous": true,
+    "min_area": 204,
+    "total_area": 38232
+  },
+  {
+    "name": "20150921_132038_image271.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 37,
+    "max_id": 37,
+    "contiguous": true,
+    "min_area": 148,
+    "total_area": 24409
+  },
+  {
+    "name": "20150921_131833_image196.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 40,
+    "max_id": 40,
+    "contiguous": true,
+    "min_area": 140,
+    "total_area": 23263
+  },
+  {
+    "name": "20150921_131346_image631.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 65,
+    "max_id": 65,
+    "contiguous": true,
+    "min_area": 72,
+    "total_area": 37246
+  },
+  {
+    "name": "20150921_131453_image636.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 16,
+    "max_id": 16,
+    "contiguous": true,
+    "min_area": 106,
+    "total_area": 7634
+  },
+  {
+    "name": "20150921_131625_image656.png",
+    "group": "20150921_131625",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 36,
+    "max_id": 36,
+    "contiguous": true,
+    "min_area": 155,
+    "total_area": 23650
+  },
+  {
+    "name": "20150919_174151_image81.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 96,
+    "max_id": 96,
+    "contiguous": true,
+    "min_area": 72,
+    "total_area": 44957
+  },
+  {
+    "name": "20150919_174730_image66.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 7,
+    "max_id": 7,
+    "contiguous": true,
+    "min_area": 155,
+    "total_area": 2416
+  },
+  {
+    "name": "20150919_174151_image236.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 97,
+    "max_id": 97,
+    "contiguous": true,
+    "min_area": 100,
+    "total_area": 60909
+  },
+  {
+    "name": "20150919_174730_image321.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 32,
+    "max_id": 32,
+    "contiguous": true,
+    "min_area": 86,
+    "total_area": 8276
+  },
+  {
+    "name": "20150921_131833_image516.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 53,
+    "max_id": 53,
+    "contiguous": true,
+    "min_area": 112,
+    "total_area": 29135
+  },
+  {
+    "name": "20150921_131625_image1091.png",
+    "group": "20150921_131625",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 50,
+    "max_id": 50,
+    "contiguous": true,
+    "min_area": 215,
+    "total_area": 37550
+  },
+  {
+    "name": "20150921_131234_image306.png",
+    "group": "20150921_131234",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 67,
+    "max_id": 67,
+    "contiguous": true,
+    "min_area": 98,
+    "total_area": 23382
+  },
+  {
+    "name": "20150921_131453_image801.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 70,
+    "max_id": 70,
+    "contiguous": true,
+    "min_area": 55,
+    "total_area": 39336
+  },
+  {
+    "name": "20150921_132245_image786.png",
+    "group": "20150921_132245",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 6,
+    "max_id": 6,
+    "contiguous": true,
+    "min_area": 297,
+    "total_area": 3412
+  },
+  {
+    "name": "20150921_132038_image496.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 27,
+    "max_id": 27,
+    "contiguous": true,
+    "min_area": 193,
+    "total_area": 18775
+  },
+  {
+    "name": "20150921_131453_image1056.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 56,
+    "max_id": 56,
+    "contiguous": true,
+    "min_area": 77,
+    "total_area": 35252
+  },
+  {
+    "name": "20150919_174151_image136.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 121,
+    "max_id": 121,
+    "contiguous": true,
+    "min_area": 107,
+    "total_area": 70609
+  },
+  {
+    "name": "20150921_132038_image1101.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 17,
+    "max_id": 17,
+    "contiguous": true,
+    "min_area": 122,
+    "total_area": 7482
+  },
+  {
+    "name": "20150921_132038_image66.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 30,
+    "max_id": 30,
+    "contiguous": true,
+    "min_area": 48,
+    "total_area": 11521
+  },
+  {
+    "name": "20150919_174730_image221.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 6,
+    "max_id": 6,
+    "contiguous": true,
+    "min_area": 208,
+    "total_area": 2466
+  },
+  {
+    "name": "20150921_131833_image416.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 36,
+    "max_id": 36,
+    "contiguous": true,
+    "min_area": 196,
+    "total_area": 22701
+  },
+  {
+    "name": "20150919_174730_image486.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 51,
+    "max_id": 51,
+    "contiguous": true,
+    "min_area": 89,
+    "total_area": 14882
+  },
+  {
+    "name": "20150921_131833_image71.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 24,
+    "max_id": 24,
+    "contiguous": true,
+    "min_area": 164,
+    "total_area": 13709
+  },
+  {
+    "name": "20150921_131729_image116.png",
+    "group": "20150921_131729",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 21,
+    "max_id": 21,
+    "contiguous": true,
+    "min_area": 241,
+    "total_area": 26285
+  },
+  {
+    "name": "20150921_131346_image1.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 67,
+    "max_id": 67,
+    "contiguous": true,
+    "min_area": 131,
+    "total_area": 36866
+  },
+  {
+    "name": "20150921_132038_image131.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 68,
+    "max_id": 68,
+    "contiguous": true,
+    "min_area": 36,
+    "total_area": 15220
+  },
+  {
+    "name": "20150919_174151_image36.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 94,
+    "max_id": 94,
+    "contiguous": true,
+    "min_area": 67,
+    "total_area": 43086
+  },
+  {
+    "name": "20150921_131453_image701.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 27,
+    "max_id": 27,
+    "contiguous": true,
+    "min_area": 290,
+    "total_area": 18149
+  },
+  {
+    "name": "20150921_131346_image1146.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 13,
+    "max_id": 13,
+    "contiguous": true,
+    "min_area": 387,
+    "total_area": 13223
+  },
+  {
+    "name": "20150921_131833_image321.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 39,
+    "max_id": 39,
+    "contiguous": true,
+    "min_area": 81,
+    "total_area": 17638
+  },
+  {
+    "name": "20150921_132038_image1001.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 15,
+    "max_id": 15,
+    "contiguous": true,
+    "min_area": 150,
+    "total_area": 8633
+  },
+  {
+    "name": "20150919_174730_image121.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 8,
+    "max_id": 8,
+    "contiguous": true,
+    "min_area": 193,
+    "total_area": 3049
+  },
+  {
+    "name": "20150921_131625_image361.png",
+    "group": "20150921_131625",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 100,
+    "max_id": 100,
+    "contiguous": true,
+    "min_area": 179,
+    "total_area": 91129
+  },
+  {
+    "name": "20150921_131729_image286.png",
+    "group": "20150921_131729",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 41,
+    "max_id": 41,
+    "contiguous": true,
+    "min_area": 136,
+    "total_area": 33287
+  },
+  {
+    "name": "20150921_131729_image551.png",
+    "group": "20150921_131729",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 40,
+    "max_id": 40,
+    "contiguous": true,
+    "min_area": 117,
+    "total_area": 32201
+  },
+  {
+    "name": "20150921_131234_image206.png",
+    "group": "20150921_131234",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 40,
+    "max_id": 40,
+    "contiguous": true,
+    "min_area": 140,
+    "total_area": 22199
+  },
+  {
+    "name": "20150919_174151_image471.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 92,
+    "max_id": 92,
+    "contiguous": true,
+    "min_area": 116,
+    "total_area": 53059
+  },
+  {
+    "name": "20150921_131346_image1046.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 4,
+    "max_id": 4,
+    "contiguous": true,
+    "min_area": 159,
+    "total_area": 3084
+  },
+  {
+    "name": "20150921_131833_image221.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 42,
+    "max_id": 42,
+    "contiguous": true,
+    "min_area": 143,
+    "total_area": 28432
+  },
+  {
+    "name": "20150921_131453_image1121.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 35,
+    "max_id": 35,
+    "contiguous": true,
+    "min_area": 180,
+    "total_area": 28451
+  },
+  {
+    "name": "20150921_131234_image641.png",
+    "group": "20150921_131234",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 10,
+    "max_id": 10,
+    "contiguous": true,
+    "min_area": 92,
+    "total_area": 5082
+  },
+  {
+    "name": "20150921_131833_image26.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 23,
+    "max_id": 23,
+    "contiguous": true,
+    "min_area": 164,
+    "total_area": 13341
+  },
+  {
+    "name": "20150921_131729_image451.png",
+    "group": "20150921_131729",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 46,
+    "max_id": 46,
+    "contiguous": true,
+    "min_area": 167,
+    "total_area": 51489
+  },
+  {
+    "name": "20150919_174730_image611.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 62,
+    "max_id": 62,
+    "contiguous": true,
+    "min_area": 68,
+    "total_area": 28330
+  },
+  {
+    "name": "20150921_131833_image121.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 8,
+    "max_id": 8,
+    "contiguous": true,
+    "min_area": 102,
+    "total_area": 3868
+  },
+  {
+    "name": "20150919_174730_image191.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 8,
+    "max_id": 8,
+    "contiguous": true,
+    "min_area": 158,
+    "total_area": 2851
+  },
+  {
+    "name": "20150921_131833_image386.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 30,
+    "max_id": 30,
+    "contiguous": true,
+    "min_area": 97,
+    "total_area": 10926
+  },
+  {
+    "name": "20150921_131625_image161.png",
+    "group": "20150921_131625",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 57,
+    "max_id": 57,
+    "contiguous": true,
+    "min_area": 240,
+    "total_area": 53386
+  },
+  {
+    "name": "20150921_131234_image541.png",
+    "group": "20150921_131234",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 13,
+    "max_id": 13,
+    "contiguous": true,
+    "min_area": 201,
+    "total_area": 8013
+  },
+  {
+    "name": "20150921_131346_image821.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 22,
+    "max_id": 22,
+    "contiguous": true,
+    "min_area": 182,
+    "total_area": 12242
+  },
+  {
+    "name": "20150921_131453_image671.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 19,
+    "max_id": 19,
+    "contiguous": true,
+    "min_area": 251,
+    "total_area": 10969
+  },
+  {
+    "name": "20150921_131729_image71.png",
+    "group": "20150921_131729",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 19,
+    "max_id": 19,
+    "contiguous": true,
+    "min_area": 302,
+    "total_area": 22131
+  },
+  {
+    "name": "20150921_132038_image1.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 29,
+    "max_id": 29,
+    "contiguous": true,
+    "min_area": 100,
+    "total_area": 12681
+  },
+  {
+    "name": "20150919_174730_image246.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 1,
+    "max_id": 1,
+    "contiguous": true,
+    "min_area": 224,
+    "total_area": 224
+  },
+  {
+    "name": "20150921_131625_image751.png",
+    "group": "20150921_131625",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 63,
+    "max_id": 63,
+    "contiguous": true,
+    "min_area": 112,
+    "total_area": 36818
+  },
+  {
+    "name": "20150921_131729_image676.png",
+    "group": "20150921_131729",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 46,
+    "max_id": 46,
+    "contiguous": true,
+    "min_area": 184,
+    "total_area": 41512
+  },
+  {
+    "name": "20150921_131625_image1.png",
+    "group": "20150921_131625",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 61,
+    "max_id": 61,
+    "contiguous": true,
+    "min_area": 150,
+    "total_area": 39386
+  },
+  {
+    "name": "20150921_131833_image96.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 22,
+    "max_id": 22,
+    "contiguous": true,
+    "min_area": 101,
+    "total_area": 13659
+  },
+  {
+    "name": "20150921_131453_image996.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 57,
+    "max_id": 57,
+    "contiguous": true,
+    "min_area": 139,
+    "total_area": 36411
+  },
+  {
+    "name": "20150921_131346_image991.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 5,
+    "max_id": 5,
+    "contiguous": true,
+    "min_area": 164,
+    "total_area": 2957
+  },
+  {
+    "name": "20150921_132038_image156.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 71,
+    "max_id": 71,
+    "contiguous": true,
+    "min_area": 37,
+    "total_area": 14910
+  },
+  {
+    "name": "20150921_132245_image446.png",
+    "group": "20150921_132245",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 30,
+    "max_id": 30,
+    "contiguous": true,
+    "min_area": 163,
+    "total_area": 13761
+  },
+  {
+    "name": "20150919_174151_image6.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 95,
+    "max_id": 95,
+    "contiguous": true,
+    "min_area": 70,
+    "total_area": 37056
+  },
+  {
+    "name": "20150921_131346_image721.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 70,
+    "max_id": 70,
+    "contiguous": true,
+    "min_area": 161,
+    "total_area": 58082
+  },
+  {
+    "name": "20150919_174730_image681.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 65,
+    "max_id": 65,
+    "contiguous": true,
+    "min_area": 80,
+    "total_area": 29061
+  },
+  {
+    "name": "20150921_131833_image191.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 39,
+    "max_id": 39,
+    "contiguous": true,
+    "min_area": 166,
+    "total_area": 25467
+  },
+  {
+    "name": "20150921_132038_image686.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 24,
+    "max_id": 24,
+    "contiguous": true,
+    "min_area": 149,
+    "total_area": 15704
+  },
+  {
+    "name": "20150921_131729_image311.png",
+    "group": "20150921_131729",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 38,
+    "max_id": 38,
+    "contiguous": true,
+    "min_area": 234,
+    "total_area": 35048
+  },
+  {
+    "name": "20150921_132245_image976.png",
+    "group": "20150921_132245",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 5,
+    "max_id": 5,
+    "contiguous": true,
+    "min_area": 376,
+    "total_area": 4653
+  },
+  {
+    "name": "20150919_174730_image146.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 12,
+    "max_id": 12,
+    "contiguous": true,
+    "min_area": 159,
+    "total_area": 4291
+  },
+  {
+    "name": "20150919_174730_image411.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 48,
+    "max_id": 48,
+    "contiguous": true,
+    "min_area": 88,
+    "total_area": 17918
+  },
+  {
+    "name": "20150921_131453_image631.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 18,
+    "max_id": 18,
+    "contiguous": true,
+    "min_area": 109,
+    "total_area": 6664
+  },
+  {
+    "name": "20150921_131625_image651.png",
+    "group": "20150921_131625",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 37,
+    "max_id": 37,
+    "contiguous": true,
+    "min_area": 155,
+    "total_area": 23361
+  },
+  {
+    "name": "20150919_174730_image61.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 4,
+    "max_id": 4,
+    "contiguous": true,
+    "min_area": 184,
+    "total_area": 1406
+  },
+  {
+    "name": "20150919_174151_image231.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 101,
+    "max_id": 101,
+    "contiguous": true,
+    "min_area": 193,
+    "total_area": 84913
+  },
+  {
+    "name": "20150921_131346_image26.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 57,
+    "max_id": 57,
+    "contiguous": true,
+    "min_area": 174,
+    "total_area": 33244
+  },
+  {
+    "name": "20150921_131346_image891.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 27,
+    "max_id": 27,
+    "contiguous": true,
+    "min_area": 196,
+    "total_area": 13150
+  },
+  {
+    "name": "20150919_174730_image736.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 76,
+    "max_id": 76,
+    "contiguous": true,
+    "min_area": 153,
+    "total_area": 40814
+  },
+  {
+    "name": "20150921_132038_image1196.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 8,
+    "max_id": 8,
+    "contiguous": true,
+    "min_area": 347,
+    "total_area": 4754
+  },
+  {
+    "name": "20150919_174151_image496.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 81,
+    "max_id": 81,
+    "contiguous": true,
+    "min_area": 156,
+    "total_area": 49565
+  },
+  {
+    "name": "20150921_131833_image246.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 52,
+    "max_id": 52,
+    "contiguous": true,
+    "min_area": 108,
+    "total_area": 28929
+  },
+  {
+    "name": "20150921_131833_image511.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 51,
+    "max_id": 51,
+    "contiguous": true,
+    "min_area": 188,
+    "total_area": 36193
+  },
+  {
+    "name": "20150919_174730_image581.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 79,
+    "max_id": 79,
+    "contiguous": true,
+    "min_area": 125,
+    "total_area": 37313
+  },
+  {
+    "name": "20150921_131625_image706.png",
+    "group": "20150921_131625",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 27,
+    "max_id": 27,
+    "contiguous": true,
+    "min_area": 150,
+    "total_area": 12633
+  },
+  {
+    "name": "20150921_131234_image26.png",
+    "group": "20150921_131234",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 68,
+    "max_id": 68,
+    "contiguous": true,
+    "min_area": 79,
+    "total_area": 33431
+  },
+  {
+    "name": "20150921_131453_image76.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 34,
+    "max_id": 34,
+    "contiguous": true,
+    "min_area": 97,
+    "total_area": 19736
+  },
+  {
+    "name": "20150921_131234_image666.png",
+    "group": "20150921_131234",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 8,
+    "max_id": 8,
+    "contiguous": true,
+    "min_area": 142,
+    "total_area": 5680
+  },
+  {
+    "name": "20150921_131346_image946.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 6,
+    "max_id": 6,
+    "contiguous": true,
+    "min_area": 292,
+    "total_area": 3137
+  },
+  {
+    "name": "20150919_174151_image131.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 111,
+    "max_id": 111,
+    "contiguous": true,
+    "min_area": 64,
+    "total_area": 44455
+  },
+  {
+    "name": "20150921_132038_image61.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 34,
+    "max_id": 34,
+    "contiguous": true,
+    "min_area": 85,
+    "total_area": 13316
+  },
+  {
+    "name": "20150921_131833_image146.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 12,
+    "max_id": 12,
+    "contiguous": true,
+    "min_area": 137,
+    "total_area": 6793
+  },
+  {
+    "name": "20150921_131833_image411.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 39,
+    "max_id": 39,
+    "contiguous": true,
+    "min_area": 107,
+    "total_area": 21184
+  },
+  {
+    "name": "20150921_132038_image906.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 5,
+    "max_id": 5,
+    "contiguous": true,
+    "min_area": 214,
+    "total_area": 3396
+  },
+  {
+    "name": "20150919_174730_image16.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 30,
+    "max_id": 30,
+    "contiguous": true,
+    "min_area": 251,
+    "total_area": 18121
+  },
+  {
+    "name": "20150919_174151_image31.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 99,
+    "max_id": 99,
+    "contiguous": true,
+    "min_area": 70,
+    "total_area": 43286
+  },
+  {
+    "name": "20150921_131346_image1141.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 13,
+    "max_id": 13,
+    "contiguous": true,
+    "min_area": 425,
+    "total_area": 13364
+  },
+  {
+    "name": "20150921_131625_image186.png",
+    "group": "20150921_131625",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 45,
+    "max_id": 45,
+    "contiguous": true,
+    "min_area": 139,
+    "total_area": 37801
+  },
+  {
+    "name": "20150921_132245_image836.png",
+    "group": "20150921_132245",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 8,
+    "max_id": 8,
+    "contiguous": true,
+    "min_area": 418,
+    "total_area": 5349
+  },
+  {
+    "name": "20150921_131234_image566.png",
+    "group": "20150921_131234",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 7,
+    "max_id": 7,
+    "contiguous": true,
+    "min_area": 259,
+    "total_area": 3557
+  },
+  {
+    "name": "20150921_131346_image846.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 23,
+    "max_id": 23,
+    "contiguous": true,
+    "min_area": 206,
+    "total_area": 13090
+  },
+  {
+    "name": "20150921_132038_image391.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 72,
+    "max_id": 72,
+    "contiguous": true,
+    "min_area": 145,
+    "total_area": 51861
+  },
+  {
+    "name": "20150919_174730_image536.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 77,
+    "max_id": 77,
+    "contiguous": true,
+    "min_area": 105,
+    "total_area": 28668
+  },
+  {
+    "name": "20150921_131729_image281.png",
+    "group": "20150921_131729",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 41,
+    "max_id": 41,
+    "contiguous": true,
+    "min_area": 136,
+    "total_area": 34088
+  },
+  {
+    "name": "20150921_131234_image201.png",
+    "group": "20150921_131234",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 43,
+    "max_id": 43,
+    "contiguous": true,
+    "min_area": 154,
+    "total_area": 22987
+  },
+  {
+    "name": "20150919_174151_image621.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 87,
+    "max_id": 87,
+    "contiguous": true,
+    "min_area": 82,
+    "total_area": 68645
+  },
+  {
+    "name": "20150921_131453_image6.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 48,
+    "max_id": 48,
+    "contiguous": true,
+    "min_area": 93,
+    "total_area": 20003
+  },
+  {
+    "name": "20150921_131346_image1041.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 4,
+    "max_id": 4,
+    "contiguous": true,
+    "min_area": 198,
+    "total_area": 2779
+  },
+  {
+    "name": "20150921_132038_image16.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 32,
+    "max_id": 32,
+    "contiguous": true,
+    "min_area": 112,
+    "total_area": 14486
+  },
+  {
+    "name": "20150919_174730_image436.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 45,
+    "max_id": 45,
+    "contiguous": true,
+    "min_area": 154,
+    "total_area": 18644
+  },
+  {
+    "name": "20150921_131833_image21.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 25,
+    "max_id": 25,
+    "contiguous": true,
+    "min_area": 147,
+    "total_area": 12625
+  },
+  {
+    "name": "20150921_131625_image676.png",
+    "group": "20150921_131625",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 29,
+    "max_id": 29,
+    "contiguous": true,
+    "min_area": 155,
+    "total_area": 18525
+  },
+  {
+    "name": "20150919_174730_image86.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 5,
+    "max_id": 5,
+    "contiguous": true,
+    "min_area": 327,
+    "total_area": 2377
+  },
+  {
+    "name": "20150919_174730_image341.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 36,
+    "max_id": 36,
+    "contiguous": true,
+    "min_area": 101,
+    "total_area": 11017
+  },
+  {
+    "name": "20150921_132245_image901.png",
+    "group": "20150921_132245",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 9,
+    "max_id": 9,
+    "contiguous": true,
+    "min_area": 402,
+    "total_area": 6383
+  },
+  {
+    "name": "20150921_131729_image771.png",
+    "group": "20150921_131729",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 56,
+    "max_id": 56,
+    "contiguous": true,
+    "min_area": 107,
+    "total_area": 46323
+  },
+  {
+    "name": "20150921_131833_image536.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 60,
+    "max_id": 60,
+    "contiguous": true,
+    "min_area": 95,
+    "total_area": 35960
+  },
+  {
+    "name": "20150921_131833_image381.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 37,
+    "max_id": 37,
+    "contiguous": true,
+    "min_area": 41,
+    "total_area": 14821
+  },
+  {
+    "name": "20150921_131729_image501.png",
+    "group": "20150921_131729",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 39,
+    "max_id": 39,
+    "contiguous": true,
+    "min_area": 249,
+    "total_area": 50025
+  },
+  {
+    "name": "20150921_131453_image1076.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 32,
+    "max_id": 32,
+    "contiguous": true,
+    "min_area": 120,
+    "total_area": 26618
+  },
+  {
+    "name": "20150919_174151_image156.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 114,
+    "max_id": 114,
+    "contiguous": true,
+    "min_area": 132,
+    "total_area": 50949
+  },
+  {
+    "name": "20150919_174730_image241.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 2,
+    "max_id": 2,
+    "contiguous": true,
+    "min_area": 91,
+    "total_area": 285
+  },
+  {
+    "name": "20150921_132038_image86.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 40,
+    "max_id": 40,
+    "contiguous": true,
+    "min_area": 50,
+    "total_area": 12201
+  },
+  {
+    "name": "20150921_132038_image1386.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 25,
+    "max_id": 25,
+    "contiguous": true,
+    "min_area": 177,
+    "total_area": 13423
+  },
+  {
+    "name": "20150921_131833_image436.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 45,
+    "max_id": 45,
+    "contiguous": true,
+    "min_area": 188,
+    "total_area": 31611
+  },
+  {
+    "name": "20150921_131833_image91.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 19,
+    "max_id": 19,
+    "contiguous": true,
+    "min_area": 136,
+    "total_area": 13750
+  },
+  {
+    "name": "20150921_131453_image991.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 57,
+    "max_id": 57,
+    "contiguous": true,
+    "min_area": 101,
+    "total_area": 31986
+  },
+  {
+    "name": "20150921_131453_image721.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 29,
+    "max_id": 29,
+    "contiguous": true,
+    "min_area": 221,
+    "total_area": 16713
+  },
+  {
+    "name": "20150921_132038_image151.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 86,
+    "max_id": 86,
+    "contiguous": true,
+    "min_area": 54,
+    "total_area": 16604
+  },
+  {
+    "name": "20150919_174151_image56.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 108,
+    "max_id": 108,
+    "contiguous": true,
+    "min_area": 68,
+    "total_area": 50532
+  },
+  {
+    "name": "20150919_174151_image1.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 95,
+    "max_id": 95,
+    "contiguous": true,
+    "min_area": 70,
+    "total_area": 42816
+  },
+  {
+    "name": "20150921_131453_image1241.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 52,
+    "max_id": 52,
+    "contiguous": true,
+    "min_area": 110,
+    "total_area": 31679
+  },
+  {
+    "name": "20150919_174730_image141.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 12,
+    "max_id": 12,
+    "contiguous": true,
+    "min_area": 189,
+    "total_area": 4347
+  },
+  {
+    "name": "20150921_131453_image891.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 58,
+    "max_id": 58,
+    "contiguous": true,
+    "min_area": 156,
+    "total_area": 40530
+  },
+  {
+    "name": "20150921_131346_image21.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 58,
+    "max_id": 58,
+    "contiguous": true,
+    "min_area": 184,
+    "total_area": 34607
+  },
+  {
+    "name": "20150921_131234_image661.png",
+    "group": "20150921_131234",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 6,
+    "max_id": 6,
+    "contiguous": true,
+    "min_area": 282,
+    "total_area": 5105
+  },
+  {
+    "name": "20150921_132038_image1191.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 5,
+    "max_id": 5,
+    "contiguous": true,
+    "min_area": 329,
+    "total_area": 3268
+  },
+  {
+    "name": "20150921_131346_image1066.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 5,
+    "max_id": 5,
+    "contiguous": true,
+    "min_area": 252,
+    "total_area": 2991
+  },
+  {
+    "name": "20150921_131833_image241.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 51,
+    "max_id": 51,
+    "contiguous": true,
+    "min_area": 67,
+    "total_area": 28445
+  },
+  {
+    "name": "20150921_131833_image46.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 23,
+    "max_id": 23,
+    "contiguous": true,
+    "min_area": 88,
+    "total_area": 13550
+  },
+  {
+    "name": "20150921_131729_image21.png",
+    "group": "20150921_131729",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 11,
+    "max_id": 11,
+    "contiguous": true,
+    "min_area": 268,
+    "total_area": 7705
+  },
+  {
+    "name": "20150921_131453_image1141.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 48,
+    "max_id": 48,
+    "contiguous": true,
+    "min_area": 249,
+    "total_area": 32553
+  },
+  {
+    "name": "20150921_131625_image701.png",
+    "group": "20150921_131625",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 28,
+    "max_id": 28,
+    "contiguous": true,
+    "min_area": 104,
+    "total_area": 13900
+  },
+  {
+    "name": "20150921_131234_image21.png",
+    "group": "20150921_131234",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 68,
+    "max_id": 68,
+    "contiguous": true,
+    "min_area": 130,
+    "total_area": 34621
+  },
+  {
+    "name": "20150921_131453_image946.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 44,
+    "max_id": 44,
+    "contiguous": true,
+    "min_area": 218,
+    "total_area": 35409
+  },
+  {
+    "name": "20150921_131729_image471.png",
+    "group": "20150921_131729",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 46,
+    "max_id": 46,
+    "contiguous": true,
+    "min_area": 123,
+    "total_area": 34027
+  },
+  {
+    "name": "20150921_131625_image966.png",
+    "group": "20150921_131625",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 85,
+    "max_id": 85,
+    "contiguous": true,
+    "min_area": 153,
+    "total_area": 54458
+  },
+  {
+    "name": "20150921_131346_image941.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 9,
+    "max_id": 9,
+    "contiguous": true,
+    "min_area": 220,
+    "total_area": 4626
+  },
+  {
+    "name": "20150921_132038_image106.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 73,
+    "max_id": 73,
+    "contiguous": true,
+    "min_area": 37,
+    "total_area": 22142
+  },
+  {
+    "name": "20150921_131346_image406.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 55,
+    "max_id": 55,
+    "contiguous": true,
+    "min_area": 183,
+    "total_area": 39543
+  },
+  {
+    "name": "20150919_174730_image631.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 50,
+    "max_id": 50,
+    "contiguous": true,
+    "min_area": 101,
+    "total_area": 22149
+  },
+  {
+    "name": "20150921_132038_image636.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 43,
+    "max_id": 43,
+    "contiguous": true,
+    "min_area": 209,
+    "total_area": 27967
+  },
+  {
+    "name": "20150921_131833_image141.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 6,
+    "max_id": 6,
+    "contiguous": true,
+    "min_area": 188,
+    "total_area": 3621
+  },
+  {
+    "name": "20150921_132038_image901.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 7,
+    "max_id": 7,
+    "contiguous": true,
+    "min_area": 219,
+    "total_area": 3605
+  },
+  {
+    "name": "20150921_131625_image336.png",
+    "group": "20150921_131625",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 96,
+    "max_id": 96,
+    "contiguous": true,
+    "min_area": 150,
+    "total_area": 75441
+  },
+  {
+    "name": "20150919_174730_image11.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 31,
+    "max_id": 31,
+    "contiguous": true,
+    "min_area": 117,
+    "total_area": 17958
+  },
+  {
+    "name": "20150921_131234_image561.png",
+    "group": "20150921_131234",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 8,
+    "max_id": 8,
+    "contiguous": true,
+    "min_area": 258,
+    "total_area": 4133
+  },
+  {
+    "name": "20150921_131346_image841.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 32,
+    "max_id": 32,
+    "contiguous": true,
+    "min_area": 92,
+    "total_area": 15118
+  },
+  {
+    "name": "20150921_131453_image691.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 30,
+    "max_id": 30,
+    "contiguous": true,
+    "min_area": 187,
+    "total_area": 18459
+  },
+  {
+    "name": "20150919_174730_image266.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 14,
+    "max_id": 14,
+    "contiguous": true,
+    "min_area": 132,
+    "total_area": 2746
+  },
+  {
+    "name": "20150921_131625_image236.png",
+    "group": "20150921_131625",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 48,
+    "max_id": 48,
+    "contiguous": true,
+    "min_area": 271,
+    "total_area": 46100
+  },
+  {
+    "name": "20150921_131234_image91.png",
+    "group": "20150921_131234",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 56,
+    "max_id": 56,
+    "contiguous": true,
+    "min_area": 133,
+    "total_area": 28197
+  },
+  {
+    "name": "20150921_131234_image461.png",
+    "group": "20150921_131234",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 60,
+    "max_id": 60,
+    "contiguous": true,
+    "min_area": 76,
+    "total_area": 29325
+  },
+  {
+    "name": "20150921_131453_image1.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 71,
+    "max_id": 71,
+    "contiguous": true,
+    "min_area": 44,
+    "total_area": 25944
+  },
+  {
+    "name": "20150921_131346_image211.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 57,
+    "max_id": 57,
+    "contiguous": true,
+    "min_area": 112,
+    "total_area": 33745
+  },
+  {
+    "name": "20150921_131453_image26.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 48,
+    "max_id": 48,
+    "contiguous": true,
+    "min_area": 127,
+    "total_area": 24944
+  },
+  {
+    "name": "20150921_131625_image501.png",
+    "group": "20150921_131625",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 103,
+    "max_id": 103,
+    "contiguous": true,
+    "min_area": 148,
+    "total_area": 74880
+  },
+  {
+    "name": "20150919_174730_image1146.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 107,
+    "max_id": 107,
+    "contiguous": true,
+    "min_area": 89,
+    "total_area": 50137
+  },
+  {
+    "name": "20150921_132038_image176.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 71,
+    "max_id": 71,
+    "contiguous": true,
+    "min_area": 87,
+    "total_area": 21148
+  },
+  {
+    "name": "20150921_131625_image91.png",
+    "group": "20150921_131625",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 39,
+    "max_id": 39,
+    "contiguous": true,
+    "min_area": 214,
+    "total_area": 35081
+  },
+  {
+    "name": "20150921_131453_image746.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 54,
+    "max_id": 54,
+    "contiguous": true,
+    "min_area": 128,
+    "total_area": 36671
+  },
+  {
+    "name": "20150921_132038_image11.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 33,
+    "max_id": 33,
+    "contiguous": true,
+    "min_area": 103,
+    "total_area": 13306
+  },
+  {
+    "name": "20150921_132038_image971.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 16,
+    "max_id": 16,
+    "contiguous": true,
+    "min_area": 404,
+    "total_area": 14084
+  },
+  {
+    "name": "20150919_174730_image166.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 10,
+    "max_id": 10,
+    "contiguous": true,
+    "min_area": 152,
+    "total_area": 3138
+  },
+  {
+    "name": "20150921_131453_image651.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 29,
+    "max_id": 29,
+    "contiguous": true,
+    "min_area": 152,
+    "total_area": 16356
+  },
+  {
+    "name": "20150921_131625_image671.png",
+    "group": "20150921_131625",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 27,
+    "max_id": 27,
+    "contiguous": true,
+    "min_area": 155,
+    "total_area": 16984
+  },
+  {
+    "name": "20150921_132245_image101.png",
+    "group": "20150921_132245",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 75,
+    "max_id": 75,
+    "contiguous": true,
+    "min_area": 95,
+    "total_area": 27610
+  },
+  {
+    "name": "20150919_174730_image81.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 4,
+    "max_id": 4,
+    "contiguous": true,
+    "min_area": 230,
+    "total_area": 1306
+  },
+  {
+    "name": "20150921_132038_image341.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 50,
+    "max_id": 50,
+    "contiguous": true,
+    "min_area": 91,
+    "total_area": 37349
+  },
+  {
+    "name": "20150921_131833_image266.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 44,
+    "max_id": 44,
+    "contiguous": true,
+    "min_area": 157,
+    "total_area": 23927
+  },
+  {
+    "name": "20150921_131625_image726.png",
+    "group": "20150921_131625",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 34,
+    "max_id": 34,
+    "contiguous": true,
+    "min_area": 172,
+    "total_area": 16365
+  },
+  {
+    "name": "20150921_131346_image281.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 45,
+    "max_id": 45,
+    "contiguous": true,
+    "min_area": 169,
+    "total_area": 34899
+  },
+  {
+    "name": "20150921_131453_image96.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 38,
+    "max_id": 38,
+    "contiguous": true,
+    "min_area": 171,
+    "total_area": 30379
+  },
+  {
+    "name": "20150921_131234_image686.png",
+    "group": "20150921_131234",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 5,
+    "max_id": 5,
+    "contiguous": true,
+    "min_area": 715,
+    "total_area": 5318
+  },
+  {
+    "name": "20150921_131346_image966.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 5,
+    "max_id": 5,
+    "contiguous": true,
+    "min_area": 338,
+    "total_area": 3408
+  },
+  {
+    "name": "20150921_131453_image1071.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 30,
+    "max_id": 30,
+    "contiguous": true,
+    "min_area": 122,
+    "total_area": 23545
+  },
+  {
+    "name": "20150919_174151_image151.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 118,
+    "max_id": 118,
+    "contiguous": true,
+    "min_area": 85,
+    "total_area": 50425
+  },
+  {
+    "name": "20150921_132038_image81.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 36,
+    "max_id": 36,
+    "contiguous": true,
+    "min_area": 47,
+    "total_area": 13530
+  },
+  {
+    "name": "20150921_131234_image416.png",
+    "group": "20150921_131234",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 51,
+    "max_id": 51,
+    "contiguous": true,
+    "min_area": 179,
+    "total_area": 29382
+  },
+  {
+    "name": "20150921_131833_image166.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 38,
+    "max_id": 38,
+    "contiguous": true,
+    "min_area": 110,
+    "total_area": 24979
+  },
+  {
+    "name": "20150921_131833_image431.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 47,
+    "max_id": 47,
+    "contiguous": true,
+    "min_area": 133,
+    "total_area": 32043
+  },
+  {
+    "name": "20150921_132038_image926.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 10,
+    "max_id": 10,
+    "contiguous": true,
+    "min_area": 285,
+    "total_area": 6525
+  },
+  {
+    "name": "20150921_131625_image471.png",
+    "group": "20150921_131625",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 92,
+    "max_id": 92,
+    "contiguous": true,
+    "min_area": 151,
+    "total_area": 88665
+  },
+  {
+    "name": "20150921_131346_image601.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 24,
+    "max_id": 24,
+    "contiguous": true,
+    "min_area": 88,
+    "total_area": 9506
+  },
+  {
+    "name": "20150921_131453_image186.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 52,
+    "max_id": 52,
+    "contiguous": true,
+    "min_area": 116,
+    "total_area": 32521
+  },
+  {
+    "name": "20150919_174151_image51.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 116,
+    "max_id": 116,
+    "contiguous": true,
+    "min_area": 80,
+    "total_area": 50288
+  },
+  {
+    "name": "20150919_174730_image36.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 17,
+    "max_id": 17,
+    "contiguous": true,
+    "min_area": 213,
+    "total_area": 9104
+  },
+  {
+    "name": "20150921_131234_image586.png",
+    "group": "20150921_131234",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 10,
+    "max_id": 10,
+    "contiguous": true,
+    "min_area": 198,
+    "total_area": 4528
+  },
+  {
+    "name": "20150919_174151_image206.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 98,
+    "max_id": 98,
+    "contiguous": true,
+    "min_area": 91,
+    "total_area": 57605
+  },
+  {
+    "name": "20150919_174151_image736.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 66,
+    "max_id": 66,
+    "contiguous": true,
+    "min_area": 114,
+    "total_area": 65892
+  },
+  {
+    "name": "20150921_131234_image221.png",
+    "group": "20150921_131234",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 49,
+    "max_id": 49,
+    "contiguous": true,
+    "min_area": 147,
+    "total_area": 25301
+  },
+  {
+    "name": "20150919_174151_image641.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 89,
+    "max_id": 89,
+    "contiguous": true,
+    "min_area": 105,
+    "total_area": 92703
+  },
+  {
+    "name": "20150921_131346_image1061.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 4,
+    "max_id": 4,
+    "contiguous": true,
+    "min_area": 173,
+    "total_area": 2379
+  },
+  {
+    "name": "20150921_131234_image486.png",
+    "group": "20150921_131234",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 49,
+    "max_id": 49,
+    "contiguous": true,
+    "min_area": 104,
+    "total_area": 28931
+  },
+  {
+    "name": "20150919_174151_image106.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 99,
+    "max_id": 99,
+    "contiguous": true,
+    "min_area": 88,
+    "total_area": 40445
+  },
+  {
+    "name": "20150921_132038_image36.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 30,
+    "max_id": 30,
+    "contiguous": true,
+    "min_area": 151,
+    "total_area": 14450
+  },
+  {
+    "name": "20150921_132245_image46.png",
+    "group": "20150921_132245",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 13,
+    "max_id": 13,
+    "contiguous": true,
+    "min_area": 136,
+    "total_area": 5953
+  },
+  {
+    "name": "20150921_132038_image996.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 12,
+    "max_id": 12,
+    "contiguous": true,
+    "min_area": 139,
+    "total_area": 7596
+  },
+  {
+    "name": "20150919_174730_image456.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 35,
+    "max_id": 35,
+    "contiguous": true,
+    "min_area": 99,
+    "total_area": 11916
+  },
+  {
+    "name": "20150921_131833_image41.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 20,
+    "max_id": 20,
+    "contiguous": true,
+    "min_area": 156,
+    "total_area": 12341
+  },
+  {
+    "name": "20150921_131625_image696.png",
+    "group": "20150921_131625",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 36,
+    "max_id": 36,
+    "contiguous": true,
+    "min_area": 131,
+    "total_area": 19205
+  },
+  {
+    "name": "20150921_132038_image101.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 70,
+    "max_id": 70,
+    "contiguous": true,
+    "min_area": 23,
+    "total_area": 15798
+  },
+  {
+    "name": "20150921_132245_image656.png",
+    "group": "20150921_132245",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 9,
+    "max_id": 9,
+    "contiguous": true,
+    "min_area": 199,
+    "total_area": 5618
+  },
+  {
+    "name": "20150921_131729_image256.png",
+    "group": "20150921_131729",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 43,
+    "max_id": 43,
+    "contiguous": true,
+    "min_area": 194,
+    "total_area": 34036
+  },
+  {
+    "name": "20150921_131453_image841.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 54,
+    "max_id": 54,
+    "contiguous": true,
+    "min_area": 84,
+    "total_area": 31297
+  },
+  {
+    "name": "20150921_131729_image6.png",
+    "group": "20150921_131729",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 10,
+    "max_id": 10,
+    "contiguous": true,
+    "min_area": 251,
+    "total_area": 5591
+  },
+  {
+    "name": "20150921_131453_image1096.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 39,
+    "max_id": 39,
+    "contiguous": true,
+    "min_area": 170,
+    "total_area": 27514
+  },
+  {
+    "name": "20150919_174151_image176.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 104,
+    "max_id": 104,
+    "contiguous": true,
+    "min_area": 83,
+    "total_area": 50326
+  },
+  {
+    "name": "20150921_131346_image1016.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 4,
+    "max_id": 4,
+    "contiguous": true,
+    "min_area": 318,
+    "total_area": 2482
+  },
+  {
+    "name": "20150919_174730_image261.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 7,
+    "max_id": 7,
+    "contiguous": true,
+    "min_area": 84,
+    "total_area": 1443
+  },
+  {
+    "name": "20150921_132038_image266.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 33,
+    "max_id": 33,
+    "contiguous": true,
+    "min_area": 148,
+    "total_area": 22303
+  },
+  {
+    "name": "20150921_131453_image211.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 58,
+    "max_id": 58,
+    "contiguous": true,
+    "min_area": 160,
+    "total_area": 43669
+  },
+  {
+    "name": "20150921_131453_image21.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 49,
+    "max_id": 49,
+    "contiguous": true,
+    "min_area": 110,
+    "total_area": 24847
+  },
+  {
+    "name": "20150921_132038_image171.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 66,
+    "max_id": 66,
+    "contiguous": true,
+    "min_area": 87,
+    "total_area": 21552
+  },
+  {
+    "name": "20150919_174151_image76.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 104,
+    "max_id": 104,
+    "contiguous": true,
+    "min_area": 104,
+    "total_area": 51937
+  },
+  {
+    "name": "20150921_132038_image856.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 15,
+    "max_id": 15,
+    "contiguous": true,
+    "min_area": 250,
+    "total_area": 12995
+  },
+  {
+    "name": "20150919_174730_image161.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 11,
+    "max_id": 11,
+    "contiguous": true,
+    "min_area": 168,
+    "total_area": 3488
+  },
+  {
+    "name": "20150921_131833_image356.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 29,
+    "max_id": 29,
+    "contiguous": true,
+    "min_area": 145,
+    "total_area": 13067
+  },
+  {
+    "name": "20150921_131346_image41.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 60,
+    "max_id": 60,
+    "contiguous": true,
+    "min_area": 237,
+    "total_area": 35836
+  },
+  {
+    "name": "20150921_131234_image681.png",
+    "group": "20150921_131234",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 9,
+    "max_id": 9,
+    "contiguous": true,
+    "min_area": 243,
+    "total_area": 8910
+  },
+  {
+    "name": "20150921_131833_image66.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 23,
+    "max_id": 23,
+    "contiguous": true,
+    "min_area": 240,
+    "total_area": 13851
+  },
+  {
+    "name": "20150919_174730_image216.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 6,
+    "max_id": 6,
+    "contiguous": true,
+    "min_area": 166,
+    "total_area": 2318
+  },
+  {
+    "name": "20150921_131453_image1161.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 47,
+    "max_id": 47,
+    "contiguous": true,
+    "min_area": 149,
+    "total_area": 37743
+  },
+  {
+    "name": "20150919_174151_image301.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 109,
+    "max_id": 109,
+    "contiguous": true,
+    "min_area": 74,
+    "total_area": 82878
+  },
+  {
+    "name": "20150921_131453_image281.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 40,
+    "max_id": 40,
+    "contiguous": true,
+    "min_area": 214,
+    "total_area": 32189
+  },
+  {
+    "name": "20150921_131234_image41.png",
+    "group": "20150921_131234",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 73,
+    "max_id": 73,
+    "contiguous": true,
+    "min_area": 154,
+    "total_area": 34570
+  },
+  {
+    "name": "20150921_131453_image966.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 43,
+    "max_id": 43,
+    "contiguous": true,
+    "min_area": 137,
+    "total_area": 33409
+  },
+  {
+    "name": "20150921_131729_image491.png",
+    "group": "20150921_131729",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 42,
+    "max_id": 42,
+    "contiguous": true,
+    "min_area": 149,
+    "total_area": 33500
+  },
+  {
+    "name": "20150921_131346_image961.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 6,
+    "max_id": 6,
+    "contiguous": true,
+    "min_area": 195,
+    "total_area": 2789
+  },
+  {
+    "name": "20150921_132038_image126.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 70,
+    "max_id": 70,
+    "contiguous": true,
+    "min_area": 23,
+    "total_area": 14603
+  },
+  {
+    "name": "20150921_131833_image316.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 31,
+    "max_id": 31,
+    "contiguous": true,
+    "min_area": 223,
+    "total_area": 21461
+  },
+  {
+    "name": "20150919_174730_image386.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 56,
+    "max_id": 56,
+    "contiguous": true,
+    "min_area": 106,
+    "total_area": 24407
+  },
+  {
+    "name": "20150921_132245_image261.png",
+    "group": "20150921_132245",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 32,
+    "max_id": 32,
+    "contiguous": true,
+    "min_area": 265,
+    "total_area": 17592
+  },
+  {
+    "name": "20150921_131833_image161.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 41,
+    "max_id": 41,
+    "contiguous": true,
+    "min_area": 45,
+    "total_area": 24591
+  },
+  {
+    "name": "20150921_132038_image921.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 10,
+    "max_id": 10,
+    "contiguous": true,
+    "min_area": 134,
+    "total_area": 6395
+  },
+  {
+    "name": "20150919_174730_image116.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 8,
+    "max_id": 8,
+    "contiguous": true,
+    "min_area": 124,
+    "total_area": 2946
+  },
+  {
+    "name": "20150921_131453_image601.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 35,
+    "max_id": 35,
+    "contiguous": true,
+    "min_area": 83,
+    "total_area": 15914
+  },
+  {
+    "name": "20150921_131453_image181.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 50,
+    "max_id": 50,
+    "contiguous": true,
+    "min_area": 135,
+    "total_area": 32487
+  },
+  {
+    "name": "20150919_174730_image31.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 21,
+    "max_id": 21,
+    "contiguous": true,
+    "min_area": 171,
+    "total_area": 11843
+  },
+  {
+    "name": "20150921_131234_image581.png",
+    "group": "20150921_131234",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 12,
+    "max_id": 12,
+    "contiguous": true,
+    "min_area": 153,
+    "total_area": 6363
+  },
+  {
+    "name": "20150919_174151_image201.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 96,
+    "max_id": 96,
+    "contiguous": true,
+    "min_area": 240,
+    "total_area": 74869
+  },
+  {
+    "name": "20150921_131346_image596.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 25,
+    "max_id": 25,
+    "contiguous": true,
+    "min_area": 167,
+    "total_area": 10938
+  },
+  {
+    "name": "20150921_131833_image216.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 40,
+    "max_id": 40,
+    "contiguous": true,
+    "min_area": 143,
+    "total_area": 27432
+  },
+  {
+    "name": "20150919_174730_image286.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 16,
+    "max_id": 16,
+    "contiguous": true,
+    "min_area": 129,
+    "total_area": 4109
+  },
+  {
+    "name": "20150919_174730_image551.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 78,
+    "max_id": 78,
+    "contiguous": true,
+    "min_area": 77,
+    "total_area": 29588
+  },
+  {
+    "name": "20150921_131453_image1116.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 35,
+    "max_id": 35,
+    "contiguous": true,
+    "min_area": 141,
+    "total_area": 24728
+  },
+  {
+    "name": "20150921_131453_image236.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 46,
+    "max_id": 46,
+    "contiguous": true,
+    "min_area": 211,
+    "total_area": 37512
+  },
+  {
+    "name": "20150921_131453_image46.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 46,
+    "max_id": 46,
+    "contiguous": true,
+    "min_area": 158,
+    "total_area": 26546
+  },
+  {
+    "name": "20150921_132245_image751.png",
+    "group": "20150921_132245",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 7,
+    "max_id": 7,
+    "contiguous": true,
+    "min_area": 197,
+    "total_area": 4609
+  },
+  {
+    "name": "20150921_131234_image636.png",
+    "group": "20150921_131234",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 8,
+    "max_id": 8,
+    "contiguous": true,
+    "min_area": 205,
+    "total_area": 3940
+  },
+  {
+    "name": "20150921_131234_image481.png",
+    "group": "20150921_131234",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 55,
+    "max_id": 55,
+    "contiguous": true,
+    "min_area": 143,
+    "total_area": 29255
+  },
+  {
+    "name": "20150921_131453_image1021.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 64,
+    "max_id": 64,
+    "contiguous": true,
+    "min_area": 50,
+    "total_area": 34678
+  },
+  {
+    "name": "20150919_174151_image101.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 102,
+    "max_id": 102,
+    "contiguous": true,
+    "min_area": 66,
+    "total_area": 42592
+  },
+  {
+    "name": "20150921_131346_image496.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 80,
+    "max_id": 80,
+    "contiguous": true,
+    "min_area": 92,
+    "total_area": 44556
+  },
+  {
+    "name": "20150921_132038_image31.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 30,
+    "max_id": 30,
+    "contiguous": true,
+    "min_area": 89,
+    "total_area": 12942
+  },
+  {
+    "name": "20150921_131833_image116.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 11,
+    "max_id": 11,
+    "contiguous": true,
+    "min_area": 208,
+    "total_area": 7989
+  },
+  {
+    "name": "20150919_174730_image186.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 7,
+    "max_id": 7,
+    "contiguous": true,
+    "min_area": 187,
+    "total_area": 2621
+  },
+  {
+    "name": "20150921_131625_image691.png",
+    "group": "20150921_131625",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 42,
+    "max_id": 42,
+    "contiguous": true,
+    "min_area": 128,
+    "total_area": 22653
+  },
+  {
+    "name": "20150921_131453_image401.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 93,
+    "max_id": 94,
+    "contiguous": false,
+    "min_area": 115,
+    "total_area": 66675
+  },
+  {
+    "name": "20150921_131625_image156.png",
+    "group": "20150921_131625",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 58,
+    "max_id": 58,
+    "contiguous": true,
+    "min_area": 183,
+    "total_area": 47662
+  },
+  {
+    "name": "20150921_131234_image536.png",
+    "group": "20150921_131234",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 18,
+    "max_id": 18,
+    "contiguous": true,
+    "min_area": 133,
+    "total_area": 9936
+  },
+  {
+    "name": "20150921_132038_image361.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 66,
+    "max_id": 67,
+    "contiguous": false,
+    "min_area": 46,
+    "total_area": 48349
+  },
+  {
+    "name": "20150921_131346_image816.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 24,
+    "max_id": 24,
+    "contiguous": true,
+    "min_area": 292,
+    "total_area": 14051
+  },
+  {
+    "name": "20150921_131453_image666.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 23,
+    "max_id": 23,
+    "contiguous": true,
+    "min_area": 154,
+    "total_area": 11603
+  },
+  {
+    "name": "20150921_131833_image286.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 45,
+    "max_id": 45,
+    "contiguous": true,
+    "min_area": 179,
+    "total_area": 23802
+  },
+  {
+    "name": "20150919_174730_image506.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 68,
+    "max_id": 68,
+    "contiguous": true,
+    "min_area": 131,
+    "total_area": 23440
+  },
+  {
+    "name": "20150921_131729_image251.png",
+    "group": "20150921_131729",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 39,
+    "max_id": 39,
+    "contiguous": true,
+    "min_area": 237,
+    "total_area": 33230
+  },
+  {
+    "name": "20150921_131625_image746.png",
+    "group": "20150921_131625",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 63,
+    "max_id": 63,
+    "contiguous": true,
+    "min_area": 122,
+    "total_area": 36074
+  },
+  {
+    "name": "20150921_131625_image1111.png",
+    "group": "20150921_131625",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 53,
+    "max_id": 53,
+    "contiguous": true,
+    "min_area": 161,
+    "total_area": 36576
+  },
+  {
+    "name": "20150921_131234_image66.png",
+    "group": "20150921_131234",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 23,
+    "max_id": 23,
+    "contiguous": true,
+    "min_area": 159,
+    "total_area": 10004
+  },
+  {
+    "name": "20150921_131729_image1.png",
+    "group": "20150921_131729",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 11,
+    "max_id": 11,
+    "contiguous": true,
+    "min_area": 146,
+    "total_area": 8329
+  },
+  {
+    "name": "20150921_131346_image986.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 6,
+    "max_id": 6,
+    "contiguous": true,
+    "min_area": 242,
+    "total_area": 4067
+  },
+  {
+    "name": "20150919_174151_image171.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 116,
+    "max_id": 117,
+    "contiguous": false,
+    "min_area": 80,
+    "total_area": 50604
+  },
+  {
+    "name": "20150921_131346_image1011.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 4,
+    "max_id": 4,
+    "contiguous": true,
+    "min_area": 273,
+    "total_area": 2968
+  },
+  {
+    "name": "20150921_131234_image6.png",
+    "group": "20150921_131234",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 67,
+    "max_id": 67,
+    "contiguous": true,
+    "min_area": 104,
+    "total_area": 33534
+  },
+  {
+    "name": "20150919_174151_image856.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 86,
+    "max_id": 86,
+    "contiguous": true,
+    "min_area": 59,
+    "total_area": 48312
+  },
+  {
+    "name": "20150921_132038_image261.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 37,
+    "max_id": 37,
+    "contiguous": true,
+    "min_area": 193,
+    "total_area": 25459
+  },
+  {
+    "name": "20150921_131833_image186.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 45,
+    "max_id": 45,
+    "contiguous": true,
+    "min_area": 159,
+    "total_area": 33934
+  },
+  {
+    "name": "20150921_131833_image451.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 49,
+    "max_id": 49,
+    "contiguous": true,
+    "min_area": 199,
+    "total_area": 33175
+  },
+  {
+    "name": "20150921_131729_image306.png",
+    "group": "20150921_131729",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 43,
+    "max_id": 43,
+    "contiguous": true,
+    "min_area": 240,
+    "total_area": 43348
+  },
+  {
+    "name": "20150921_131453_image626.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 16,
+    "max_id": 16,
+    "contiguous": true,
+    "min_area": 156,
+    "total_area": 7493
+  },
+  {
+    "name": "20150921_131234_image341.png",
+    "group": "20150921_131234",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 64,
+    "max_id": 64,
+    "contiguous": true,
+    "min_area": 56,
+    "total_area": 28752
+  },
+  {
+    "name": "20150921_131346_image621.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 45,
+    "max_id": 45,
+    "contiguous": true,
+    "min_area": 152,
+    "total_area": 27686
+  },
+  {
+    "name": "20150921_131625_image646.png",
+    "group": "20150921_131625",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 39,
+    "max_id": 39,
+    "contiguous": true,
+    "min_area": 155,
+    "total_area": 25338
+  },
+  {
+    "name": "20150919_174151_image71.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 101,
+    "max_id": 101,
+    "contiguous": true,
+    "min_area": 141,
+    "total_area": 61395
+  },
+  {
+    "name": "20150919_174730_image56.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 5,
+    "max_id": 5,
+    "contiguous": true,
+    "min_area": 107,
+    "total_area": 1298
+  },
+  {
+    "name": "20150919_174151_image226.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 98,
+    "max_id": 98,
+    "contiguous": true,
+    "min_area": 96,
+    "total_area": 61216
+  },
+  {
+    "name": "20150921_131833_image351.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 30,
+    "max_id": 30,
+    "contiguous": true,
+    "min_area": 100,
+    "total_area": 12794
+  },
+  {
+    "name": "20150921_131346_image256.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 43,
+    "max_id": 43,
+    "contiguous": true,
+    "min_area": 146,
+    "total_area": 40411
+  },
+  {
+    "name": "20150921_131625_image546.png",
+    "group": "20150921_131625",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 98,
+    "max_id": 98,
+    "contiguous": true,
+    "min_area": 187,
+    "total_area": 93084
+  },
+  {
+    "name": "20150921_131346_image1081.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 3,
+    "max_id": 3,
+    "contiguous": true,
+    "min_area": 269,
+    "total_area": 1666
+  },
+  {
+    "name": "20150919_174151_image126.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 107,
+    "max_id": 107,
+    "contiguous": true,
+    "min_area": 66,
+    "total_area": 45080
+  },
+  {
+    "name": "20150921_131346_image786.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 50,
+    "max_id": 50,
+    "contiguous": true,
+    "min_area": 116,
+    "total_area": 30294
+  },
+  {
+    "name": "20150921_132038_image56.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 31,
+    "max_id": 31,
+    "contiguous": true,
+    "min_area": 70,
+    "total_area": 12917
+  },
+  {
+    "name": "20150919_174730_image211.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 9,
+    "max_id": 9,
+    "contiguous": true,
+    "min_area": 188,
+    "total_area": 3210
+  },
+  {
+    "name": "20150921_131833_image406.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 38,
+    "max_id": 38,
+    "contiguous": true,
+    "min_area": 116,
+    "total_area": 20038
+  },
+  {
+    "name": "20150921_131833_image61.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 23,
+    "max_id": 23,
+    "contiguous": true,
+    "min_area": 212,
+    "total_area": 12897
+  },
+  {
+    "name": "20150921_132038_image121.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 74,
+    "max_id": 74,
+    "contiguous": true,
+    "min_area": 60,
+    "total_area": 16810
+  },
+  {
+    "name": "20150919_174151_image26.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 102,
+    "max_id": 102,
+    "contiguous": true,
+    "min_area": 88,
+    "total_area": 44460
+  },
+  {
+    "name": "20150921_131346_image1136.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 14,
+    "max_id": 14,
+    "contiguous": true,
+    "min_area": 155,
+    "total_area": 12924
+  },
+  {
+    "name": "20150921_131833_image311.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 39,
+    "max_id": 39,
+    "contiguous": true,
+    "min_area": 134,
+    "total_area": 24074
+  },
+  {
+    "name": "20150921_131453_image1211.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 44,
+    "max_id": 44,
+    "contiguous": true,
+    "min_area": 137,
+    "total_area": 33119
+  },
+  {
+    "name": "20150919_174730_image111.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 8,
+    "max_id": 8,
+    "contiguous": true,
+    "min_area": 123,
+    "total_area": 2988
+  },
+  {
+    "name": "20150921_132038_image1256.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 8,
+    "max_id": 8,
+    "contiguous": true,
+    "min_area": 301,
+    "total_area": 5261
+  },
+  {
+    "name": "20150921_131625_image881.png",
+    "group": "20150921_131625",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 81,
+    "max_id": 81,
+    "contiguous": true,
+    "min_area": 181,
+    "total_area": 48927
+  },
+  {
+    "name": "20150919_174730_image701.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 77,
+    "max_id": 77,
+    "contiguous": true,
+    "min_area": 106,
+    "total_area": 37216
+  },
+  {
+    "name": "20150919_174151_image196.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 98,
+    "max_id": 98,
+    "contiguous": true,
+    "min_area": 85,
+    "total_area": 51633
+  },
+  {
+    "name": "20150921_132038_image1161.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 9,
+    "max_id": 9,
+    "contiguous": true,
+    "min_area": 114,
+    "total_area": 4340
+  },
+  {
+    "name": "20150921_131346_image1036.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 4,
+    "max_id": 4,
+    "contiguous": true,
+    "min_area": 161,
+    "total_area": 2726
+  },
+  {
+    "name": "20150921_132038_image286.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 37,
+    "max_id": 37,
+    "contiguous": true,
+    "min_area": 155,
+    "total_area": 22882
+  },
+  {
+    "name": "20150921_131453_image1111.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 37,
+    "max_id": 37,
+    "contiguous": true,
+    "min_area": 142,
+    "total_area": 25126
+  },
+  {
+    "name": "20150921_131729_image176.png",
+    "group": "20150921_131729",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 8,
+    "max_id": 8,
+    "contiguous": true,
+    "min_area": 470,
+    "total_area": 7196
+  },
+  {
+    "name": "20150921_131453_image231.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 47,
+    "max_id": 47,
+    "contiguous": true,
+    "min_area": 174,
+    "total_area": 38615
+  },
+  {
+    "name": "20150921_131234_image366.png",
+    "group": "20150921_131234",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 45,
+    "max_id": 45,
+    "contiguous": true,
+    "min_area": 202,
+    "total_area": 25049
+  },
+  {
+    "name": "20150921_131453_image41.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 50,
+    "max_id": 50,
+    "contiguous": true,
+    "min_area": 167,
+    "total_area": 28276
+  },
+  {
+    "name": "20150921_131234_image631.png",
+    "group": "20150921_131234",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 11,
+    "max_id": 11,
+    "contiguous": true,
+    "min_area": 180,
+    "total_area": 4872
+  },
+  {
+    "name": "20150921_131833_image16.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 26,
+    "max_id": 26,
+    "contiguous": true,
+    "min_area": 92,
+    "total_area": 13166
+  },
+  {
+    "name": "20150921_131346_image911.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 23,
+    "max_id": 23,
+    "contiguous": true,
+    "min_area": 205,
+    "total_area": 12168
+  },
+  {
+    "name": "20150919_174151_image96.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 101,
+    "max_id": 101,
+    "contiguous": true,
+    "min_area": 83,
+    "total_area": 43326
+  },
+  {
+    "name": "20150919_174151_image361.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 73,
+    "max_id": 73,
+    "contiguous": true,
+    "min_area": 109,
+    "total_area": 67961
+  },
+  {
+    "name": "20150921_131833_image111.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 13,
+    "max_id": 13,
+    "contiguous": true,
+    "min_area": 244,
+    "total_area": 9816
+  },
+  {
+    "name": "20150919_174730_image181.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 8,
+    "max_id": 8,
+    "contiguous": true,
+    "min_area": 178,
+    "total_area": 2730
+  },
+  {
+    "name": "20150921_131625_image306.png",
+    "group": "20150921_131625",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 87,
+    "max_id": 87,
+    "contiguous": true,
+    "min_area": 127,
+    "total_area": 77058
+  },
+  {
+    "name": "20150921_132245_image801.png",
+    "group": "20150921_132245",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 8,
+    "max_id": 8,
+    "contiguous": true,
+    "min_area": 143,
+    "total_area": 4325
+  },
+  {
+    "name": "20150921_131453_image661.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 31,
+    "max_id": 31,
+    "contiguous": true,
+    "min_area": 154,
+    "total_area": 14003
+  },
+  {
+    "name": "20150921_131833_image281.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 43,
+    "max_id": 43,
+    "contiguous": true,
+    "min_area": 179,
+    "total_area": 24124
+  },
+  {
+    "name": "20150919_174730_image236.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 3,
+    "max_id": 3,
+    "contiguous": true,
+    "min_area": 232,
+    "total_area": 1227
+  },
+  {
+    "name": "20150921_131234_image61.png",
+    "group": "20150921_131234",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 28,
+    "max_id": 28,
+    "contiguous": true,
+    "min_area": 159,
+    "total_area": 12006
+  },
+  {
+    "name": "20150921_131833_image86.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 23,
+    "max_id": 23,
+    "contiguous": true,
+    "min_area": 307,
+    "total_area": 21097
+  },
+  {
+    "name": "20150921_131453_image986.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 46,
+    "max_id": 46,
+    "contiguous": true,
+    "min_area": 182,
+    "total_area": 36182
+  },
+  {
+    "name": "20150921_131346_image711.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 64,
+    "max_id": 64,
+    "contiguous": true,
+    "min_area": 26,
+    "total_area": 34837
+  },
+  {
+    "name": "20150921_131346_image981.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 6,
+    "max_id": 6,
+    "contiguous": true,
+    "min_area": 227,
+    "total_area": 4002
+  },
+  {
+    "name": "20150921_132038_image146.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 76,
+    "max_id": 76,
+    "contiguous": true,
+    "min_area": 27,
+    "total_area": 15889
+  },
+  {
+    "name": "20150921_132245_image701.png",
+    "group": "20150921_132245",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 5,
+    "max_id": 5,
+    "contiguous": true,
+    "min_area": 197,
+    "total_area": 2746
+  },
+  {
+    "name": "20150921_131234_image1.png",
+    "group": "20150921_131234",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 72,
+    "max_id": 72,
+    "contiguous": true,
+    "min_area": 100,
+    "total_area": 33607
+  },
+  {
+    "name": "20150921_131833_image336.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 24,
+    "max_id": 24,
+    "contiguous": true,
+    "min_area": 91,
+    "total_area": 10685
+  },
+  {
+    "name": "20150921_131833_image181.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 45,
+    "max_id": 45,
+    "contiguous": true,
+    "min_area": 3,
+    "total_area": 34058
+  },
+  {
+    "name": "20150919_174730_image136.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 11,
+    "max_id": 11,
+    "contiguous": true,
+    "min_area": 81,
+    "total_area": 3286
+  },
+  {
+    "name": "20150921_131625_image641.png",
+    "group": "20150921_131625",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 43,
+    "max_id": 43,
+    "contiguous": true,
+    "min_area": 162,
+    "total_area": 31168
+  },
+  {
+    "name": "20150919_174730_image51.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 11,
+    "max_id": 11,
+    "contiguous": true,
+    "min_area": 169,
+    "total_area": 4579
+  },
+  {
+    "name": "20150919_174151_image221.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 88,
+    "max_id": 88,
+    "contiguous": true,
+    "min_area": 85,
+    "total_area": 53237
+  },
+  {
+    "name": "20150921_131346_image16.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 58,
+    "max_id": 58,
+    "contiguous": true,
+    "min_area": 148,
+    "total_area": 33967
+  },
+  {
+    "name": "20150921_131346_image881.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 29,
+    "max_id": 29,
+    "contiguous": true,
+    "min_area": 125,
+    "total_area": 14903
+  },
+  {
+    "name": "20150921_132245_image601.png",
+    "group": "20150921_132245",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 37,
+    "max_id": 37,
+    "contiguous": true,
+    "min_area": 108,
+    "total_area": 20028
+  },
+  {
+    "name": "20150921_131234_image16.png",
+    "group": "20150921_131234",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 71,
+    "max_id": 71,
+    "contiguous": true,
+    "min_area": 128,
+    "total_area": 33086
+  },
+  {
+    "name": "20150921_131453_image66.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 35,
+    "max_id": 35,
+    "contiguous": true,
+    "min_area": 159,
+    "total_area": 21595
+  },
+  {
+    "name": "20150921_131234_image656.png",
+    "group": "20150921_131234",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 9,
+    "max_id": 9,
+    "contiguous": true,
+    "min_area": 91,
+    "total_area": 4916
+  },
+  {
+    "name": "20150921_131346_image936.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 7,
+    "max_id": 7,
+    "contiguous": true,
+    "min_area": 223,
+    "total_area": 3797
+  },
+  {
+    "name": "20150919_174151_image121.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 117,
+    "max_id": 117,
+    "contiguous": true,
+    "min_area": 80,
+    "total_area": 49211
+  },
+  {
+    "name": "20150921_132038_image51.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 30,
+    "max_id": 30,
+    "contiguous": true,
+    "min_area": 112,
+    "total_area": 15090
+  },
+  {
+    "name": "20150919_174151_image806.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 65,
+    "max_id": 65,
+    "contiguous": true,
+    "min_area": 48,
+    "total_area": 35327
+  },
+  {
+    "name": "20150921_131833_image136.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 7,
+    "max_id": 7,
+    "contiguous": true,
+    "min_area": 141,
+    "total_area": 3210
+  },
+  {
+    "name": "20150921_131833_image401.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 31,
+    "max_id": 31,
+    "contiguous": true,
+    "min_area": 339,
+    "total_area": 21678
+  },
+  {
+    "name": "20150919_174730_image471.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 51,
+    "max_id": 51,
+    "contiguous": true,
+    "min_area": 71,
+    "total_area": 12899
+  },
+  {
+    "name": "20150921_132245_image1101.png",
+    "group": "20150921_132245",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 24,
+    "max_id": 24,
+    "contiguous": true,
+    "min_area": 107,
+    "total_area": 9992
+  },
+  {
+    "name": "20150921_131234_image556.png",
+    "group": "20150921_131234",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 9,
+    "max_id": 9,
+    "contiguous": true,
+    "min_area": 233,
+    "total_area": 3957
+  },
+  {
+    "name": "20150919_174151_image21.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 100,
+    "max_id": 100,
+    "contiguous": true,
+    "min_area": 129,
+    "total_area": 54106
+  },
+  {
+    "name": "20150921_131346_image1131.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 13,
+    "max_id": 13,
+    "contiguous": true,
+    "min_area": 410,
+    "total_area": 21752
+  },
+  {
+    "name": "20150921_131346_image151.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 67,
+    "max_id": 67,
+    "contiguous": true,
+    "min_area": 3,
+    "total_area": 56528
+  },
+  {
+    "name": "20150921_131625_image441.png",
+    "group": "20150921_131625",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 78,
+    "max_id": 78,
+    "contiguous": true,
+    "min_area": 192,
+    "total_area": 73768
+  },
+  {
+    "name": "20150921_131453_image686.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 33,
+    "max_id": 33,
+    "contiguous": true,
+    "min_area": 215,
+    "total_area": 22128
+  },
+  {
+    "name": "20150921_131729_image426.png",
+    "group": "20150921_131729",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 14,
+    "max_id": 14,
+    "contiguous": true,
+    "min_area": 383,
+    "total_area": 9731
+  },
+  {
+    "name": "20150921_131234_image86.png",
+    "group": "20150921_131234",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 35,
+    "max_id": 35,
+    "contiguous": true,
+    "min_area": 159,
+    "total_area": 18688
+  },
+  {
+    "name": "20150921_131625_image666.png",
+    "group": "20150921_131625",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 30,
+    "max_id": 30,
+    "contiguous": true,
+    "min_area": 108,
+    "total_area": 17734
+  },
+  {
+    "name": "20150919_174151_image191.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 100,
+    "max_id": 100,
+    "contiguous": true,
+    "min_area": 174,
+    "total_area": 70170
+  },
+  {
+    "name": "20150921_131346_image1031.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 3,
+    "max_id": 3,
+    "contiguous": true,
+    "min_area": 223,
+    "total_area": 2342
+  },
+  {
+    "name": "20150921_131234_image456.png",
+    "group": "20150921_131234",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 65,
+    "max_id": 65,
+    "contiguous": true,
+    "min_area": 87,
+    "total_area": 30143
+  },
+  {
+    "name": "20150921_132038_image281.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 38,
+    "max_id": 38,
+    "contiguous": true,
+    "min_area": 155,
+    "total_area": 23415
+  },
+  {
+    "name": "20150921_131346_image736.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 71,
+    "max_id": 71,
+    "contiguous": true,
+    "min_area": 116,
+    "total_area": 33756
+  },
+  {
+    "name": "20150921_131234_image361.png",
+    "group": "20150921_131234",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 48,
+    "max_id": 48,
+    "contiguous": true,
+    "min_area": 134,
+    "total_area": 24744
+  },
+  {
+    "name": "20150919_174730_image961.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 113,
+    "max_id": 113,
+    "contiguous": true,
+    "min_area": 126,
+    "total_area": 41568
+  },
+  {
+    "name": "20150919_174730_image1046.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 88,
+    "max_id": 88,
+    "contiguous": true,
+    "min_area": 110,
+    "total_area": 38653
+  },
+  {
+    "name": "20150921_131833_image471.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 56,
+    "max_id": 56,
+    "contiguous": true,
+    "min_area": 124,
+    "total_area": 28832
+  },
+  {
+    "name": "20150921_132038_image1306.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 11,
+    "max_id": 11,
+    "contiguous": true,
+    "min_area": 107,
+    "total_area": 5519
+  },
+  {
+    "name": "20150921_131453_image646.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 21,
+    "max_id": 21,
+    "contiguous": true,
+    "min_area": 76,
+    "total_area": 8093
+  },
+  {
+    "name": "20150919_174730_image426.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 47,
+    "max_id": 47,
+    "contiguous": true,
+    "min_area": 80,
+    "total_area": 19770
+  },
+  {
+    "name": "20150921_131729_image171.png",
+    "group": "20150921_131729",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 8,
+    "max_id": 8,
+    "contiguous": true,
+    "min_area": 180,
+    "total_area": 6735
+  },
+  {
+    "name": "20150921_131833_image11.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 27,
+    "max_id": 27,
+    "contiguous": true,
+    "min_area": 98,
+    "total_area": 13138
+  },
+  {
+    "name": "20150921_132038_image871.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 13,
+    "max_id": 13,
+    "contiguous": true,
+    "min_area": 188,
+    "total_area": 9759
+  },
+  {
+    "name": "20150919_174151_image91.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 105,
+    "max_id": 105,
+    "contiguous": true,
+    "min_area": 67,
+    "total_area": 44681
+  },
+  {
+    "name": "20150919_174730_image76.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 4,
+    "max_id": 4,
+    "contiguous": true,
+    "min_area": 238,
+    "total_area": 1756
+  },
+  {
+    "name": "20150919_174730_image331.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 35,
+    "max_id": 35,
+    "contiguous": true,
+    "min_area": 70,
+    "total_area": 9726
+  },
+  {
+    "name": "20150921_132038_image336.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 39,
+    "max_id": 39,
+    "contiguous": true,
+    "min_area": 91,
+    "total_area": 27720
+  },
+  {
+    "name": "20150921_131833_image526.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 56,
+    "max_id": 56,
+    "contiguous": true,
+    "min_area": 82,
+    "total_area": 29367
+  },
+  {
+    "name": "20150919_174730_image596.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 69,
+    "max_id": 69,
+    "contiguous": true,
+    "min_area": 86,
+    "total_area": 32780
+  },
+  {
+    "name": "20150919_174730_image861.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 74,
+    "max_id": 74,
+    "contiguous": true,
+    "min_area": 110,
+    "total_area": 38083
+  },
+  {
+    "name": "20150921_131625_image301.png",
+    "group": "20150921_131625",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 93,
+    "max_id": 93,
+    "contiguous": true,
+    "min_area": 180,
+    "total_area": 68717
+  },
+  {
+    "name": "20150921_131833_image371.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 41,
+    "max_id": 41,
+    "contiguous": true,
+    "min_area": 83,
+    "total_area": 17277
+  },
+  {
+    "name": "20150921_132038_image1206.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 6,
+    "max_id": 6,
+    "contiguous": true,
+    "min_area": 189,
+    "total_area": 3517
+  },
+  {
+    "name": "20150921_132245_image531.png",
+    "group": "20150921_132245",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 20,
+    "max_id": 20,
+    "contiguous": true,
+    "min_area": 180,
+    "total_area": 13114
+  },
+  {
+    "name": "20150921_131346_image276.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 42,
+    "max_id": 42,
+    "contiguous": true,
+    "min_area": 169,
+    "total_area": 35238
+  },
+  {
+    "name": "20150921_131346_image541.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 50,
+    "max_id": 50,
+    "contiguous": true,
+    "min_area": 154,
+    "total_area": 39900
+  },
+  {
+    "name": "20150921_131453_image391.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 82,
+    "max_id": 82,
+    "contiguous": true,
+    "min_area": 241,
+    "total_area": 71444
+  },
+  {
+    "name": "20150921_131453_image1066.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 39,
+    "max_id": 39,
+    "contiguous": true,
+    "min_area": 101,
+    "total_area": 34775
+  },
+  {
+    "name": "20150919_174151_image146.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 113,
+    "max_id": 113,
+    "contiguous": true,
+    "min_area": 109,
+    "total_area": 49411
+  },
+  {
+    "name": "20150919_174151_image411.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 84,
+    "max_id": 84,
+    "contiguous": true,
+    "min_area": 186,
+    "total_area": 54168
+  },
+  {
+    "name": "20150921_132038_image76.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 44,
+    "max_id": 44,
+    "contiguous": true,
+    "min_area": 34,
+    "total_area": 13807
+  },
+  {
+    "name": "20150919_174730_image231.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 4,
+    "max_id": 4,
+    "contiguous": true,
+    "min_area": 272,
+    "total_area": 2045
+  },
+  {
+    "name": "20150921_131729_image396.png",
+    "group": "20150921_131729",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 17,
+    "max_id": 17,
+    "contiguous": true,
+    "min_area": 86,
+    "total_area": 10198
+  },
+  {
+    "name": "20150921_131729_image661.png",
+    "group": "20150921_131729",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 42,
+    "max_id": 42,
+    "contiguous": true,
+    "min_area": 233,
+    "total_area": 29975
+  },
+  {
+    "name": "20150919_174730_image496.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 56,
+    "max_id": 56,
+    "contiguous": true,
+    "min_area": 87,
+    "total_area": 17290
+  },
+  {
+    "name": "20150919_174730_image761.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 74,
+    "max_id": 74,
+    "contiguous": true,
+    "min_area": 133,
+    "total_area": 48230
+  },
+  {
+    "name": "20150921_131833_image81.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 24,
+    "max_id": 24,
+    "contiguous": true,
+    "min_area": 193,
+    "total_area": 14801
+  },
+  {
+    "name": "20150921_131625_image201.png",
+    "group": "20150921_131625",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 47,
+    "max_id": 47,
+    "contiguous": true,
+    "min_area": 179,
+    "total_area": 42963
+  },
+  {
+    "name": "20150921_132038_image141.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 70,
+    "max_id": 70,
+    "contiguous": true,
+    "min_area": 26,
+    "total_area": 13870
+  },
+  {
+    "name": "20150919_174151_image46.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 97,
+    "max_id": 97,
+    "contiguous": true,
+    "min_area": 63,
+    "total_area": 46019
+  },
+  {
+    "name": "20150921_131453_image711.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 26,
+    "max_id": 26,
+    "contiguous": true,
+    "min_area": 202,
+    "total_area": 15332
+  },
+  {
+    "name": "20150921_131833_image331.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 26,
+    "max_id": 26,
+    "contiguous": true,
+    "min_area": 65,
+    "total_area": 10684
+  },
+  {
+    "name": "20150921_132038_image1011.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 14,
+    "max_id": 14,
+    "contiguous": true,
+    "min_area": 73,
+    "total_area": 8340
+  },
+  {
+    "name": "20150919_174730_image131.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 10,
+    "max_id": 10,
+    "contiguous": true,
+    "min_area": 129,
+    "total_area": 3420
+  },
+  {
+    "name": "20150921_131346_image11.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 59,
+    "max_id": 59,
+    "contiguous": true,
+    "min_area": 103,
+    "total_area": 33563
+  },
+  {
+    "name": "20150921_131234_image216.png",
+    "group": "20150921_131234",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 51,
+    "max_id": 51,
+    "contiguous": true,
+    "min_area": 147,
+    "total_area": 26217
+  },
+  {
+    "name": "20150921_131346_image1056.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 4,
+    "max_id": 4,
+    "contiguous": true,
+    "min_area": 186,
+    "total_area": 2922
+  },
+  {
+    "name": "20150921_131346_image341.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 54,
+    "max_id": 54,
+    "contiguous": true,
+    "min_area": 181,
+    "total_area": 39665
+  },
+  {
+    "name": "20150921_131729_image11.png",
+    "group": "20150921_131729",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 11,
+    "max_id": 11,
+    "contiguous": true,
+    "min_area": 338,
+    "total_area": 7233
+  },
+  {
+    "name": "20150921_131453_image251.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 37,
+    "max_id": 37,
+    "contiguous": true,
+    "min_area": 194,
+    "total_area": 36466
+  },
+  {
+    "name": "20150921_131234_image11.png",
+    "group": "20150921_131234",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 75,
+    "max_id": 75,
+    "contiguous": true,
+    "min_area": 86,
+    "total_area": 29392
+  },
+  {
+    "name": "20150921_131453_image936.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 44,
+    "max_id": 44,
+    "contiguous": true,
+    "min_area": 126,
+    "total_area": 28198
+  },
+  {
+    "name": "20150921_131625_image271.png",
+    "group": "20150921_131625",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 73,
+    "max_id": 73,
+    "contiguous": true,
+    "min_area": 111,
+    "total_area": 58692
+  },
+  {
+    "name": "20150921_131234_image651.png",
+    "group": "20150921_131234",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 11,
+    "max_id": 11,
+    "contiguous": true,
+    "min_area": 130,
+    "total_area": 6254
+  },
+  {
+    "name": "20150921_131833_image36.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 26,
+    "max_id": 26,
+    "contiguous": true,
+    "min_area": 306,
+    "total_area": 20731
+  },
+  {
+    "name": "20150921_131625_image1056.png",
+    "group": "20150921_131625",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 45,
+    "max_id": 45,
+    "contiguous": true,
+    "min_area": 150,
+    "total_area": 33999
+  },
+  {
+    "name": "20150921_131346_image931.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 13,
+    "max_id": 13,
+    "contiguous": true,
+    "min_area": 91,
+    "total_area": 4451
+  },
+  {
+    "name": "20150921_132038_image896.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 9,
+    "max_id": 9,
+    "contiguous": true,
+    "min_area": 229,
+    "total_area": 3725
+  },
+  {
+    "name": "20150919_174730_image356.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 40,
+    "max_id": 40,
+    "contiguous": true,
+    "min_area": 86,
+    "total_area": 11822
+  },
+  {
+    "name": "20150919_174151_image381.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 85,
+    "max_id": 85,
+    "contiguous": true,
+    "min_area": 178,
+    "total_area": 67856
+  },
+  {
+    "name": "20150921_131833_image131.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 6,
+    "max_id": 6,
+    "contiguous": true,
+    "min_area": 222,
+    "total_area": 2411
+  },
+  {
+    "name": "20150921_132245_image1.png",
+    "group": "20150921_132245",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 18,
+    "max_id": 18,
+    "contiguous": true,
+    "min_area": 235,
+    "total_area": 9986
+  },
+  {
+    "name": "20150921_131833_image396.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 32,
+    "max_id": 32,
+    "contiguous": true,
+    "min_area": 88,
+    "total_area": 14560
+  },
+  {
+    "name": "20150921_131346_image81.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 18,
+    "max_id": 18,
+    "contiguous": true,
+    "min_area": 198,
+    "total_area": 14573
+  },
+  {
+    "name": "20150921_131234_image286.png",
+    "group": "20150921_131234",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 60,
+    "max_id": 60,
+    "contiguous": true,
+    "min_area": 129,
+    "total_area": 30486
+  },
+  {
+    "name": "20150921_131234_image551.png",
+    "group": "20150921_131234",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 10,
+    "max_id": 10,
+    "contiguous": true,
+    "min_area": 138,
+    "total_area": 3972
+  },
+  {
+    "name": "20150921_131346_image831.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 23,
+    "max_id": 23,
+    "contiguous": true,
+    "min_area": 153,
+    "total_area": 10824
+  },
+  {
+    "name": "20150921_131453_image681.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 34,
+    "max_id": 34,
+    "contiguous": true,
+    "min_area": 171,
+    "total_area": 20000
+  },
+  {
+    "name": "20150921_132038_image796.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 28,
+    "max_id": 28,
+    "contiguous": true,
+    "min_area": 164,
+    "total_area": 19809
+  },
+  {
+    "name": "20150921_131729_image421.png",
+    "group": "20150921_131729",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 13,
+    "max_id": 13,
+    "contiguous": true,
+    "min_area": 119,
+    "total_area": 8468
+  },
+  {
+    "name": "20150919_174730_image256.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 5,
+    "max_id": 5,
+    "contiguous": true,
+    "min_area": 103,
+    "total_area": 963
+  },
+  {
+    "name": "20150919_174730_image521.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 70,
+    "max_id": 70,
+    "contiguous": true,
+    "min_area": 142,
+    "total_area": 26384
+  },
+  {
+    "name": "20150919_174730_image786.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 51,
+    "max_id": 51,
+    "contiguous": true,
+    "min_area": 122,
+    "total_area": 30261
+  },
+  {
+    "name": "20150921_131453_image16.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 54,
+    "max_id": 54,
+    "contiguous": true,
+    "min_area": 88,
+    "total_area": 23688
+  },
+  {
+    "name": "20150921_131625_image226.png",
+    "group": "20150921_131625",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 47,
+    "max_id": 47,
+    "contiguous": true,
+    "min_area": 163,
+    "total_area": 43385
+  },
+  {
+    "name": "20150921_132038_image166.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 82,
+    "max_id": 82,
+    "contiguous": true,
+    "min_area": 36,
+    "total_area": 16113
+  },
+  {
+    "name": "20150921_132038_image431.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 62,
+    "max_id": 62,
+    "contiguous": true,
+    "min_area": 154,
+    "total_area": 47226
+  },
+  {
+    "name": "20150921_131234_image451.png",
+    "group": "20150921_131234",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 62,
+    "max_id": 62,
+    "contiguous": true,
+    "min_area": 1,
+    "total_area": 33209
+  },
+  {
+    "name": "20150919_174730_image156.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 11,
+    "max_id": 11,
+    "contiguous": true,
+    "min_area": 223,
+    "total_area": 3650
+  },
+  {
+    "name": "20150921_131453_image641.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 20,
+    "max_id": 20,
+    "contiguous": true,
+    "min_area": 80,
+    "total_area": 9084
+  },
+  {
+    "name": "20150921_131625_image661.png",
+    "group": "20150921_131625",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 32,
+    "max_id": 32,
+    "contiguous": true,
+    "min_area": 102,
+    "total_area": 20864
+  },
+  {
+    "name": "20150919_174730_image71.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 5,
+    "max_id": 5,
+    "contiguous": true,
+    "min_area": 172,
+    "total_area": 1432
+  },
+  {
+    "name": "20150921_131453_image106.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 40,
+    "max_id": 40,
+    "contiguous": true,
+    "min_area": 252,
+    "total_area": 30689
+  },
+  {
+    "name": "20150919_174151_image241.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 97,
+    "max_id": 97,
+    "contiguous": true,
+    "min_area": 95,
+    "total_area": 63748
+  },
+  {
+    "name": "20150921_131346_image36.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 58,
+    "max_id": 58,
+    "contiguous": true,
+    "min_area": 178,
+    "total_area": 36650
+  },
+  {
+    "name": "20150921_131833_image521.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 56,
+    "max_id": 56,
+    "contiguous": true,
+    "min_area": 122,
+    "total_area": 27794
+  },
+  {
+    "name": "20150921_131234_image36.png",
+    "group": "20150921_131234",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 72,
+    "max_id": 72,
+    "contiguous": true,
+    "min_area": 129,
+    "total_area": 35845
+  },
+  {
+    "name": "20150921_131453_image86.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 36,
+    "max_id": 36,
+    "contiguous": true,
+    "min_area": 129,
+    "total_area": 22294
+  },
+  {
+    "name": "20150921_131234_image676.png",
+    "group": "20150921_131234",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 11,
+    "max_id": 11,
+    "contiguous": true,
+    "min_area": 141,
+    "total_area": 7144
+  },
+  {
+    "name": "20150921_131729_image486.png",
+    "group": "20150921_131729",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 45,
+    "max_id": 45,
+    "contiguous": true,
+    "min_area": 123,
+    "total_area": 35454
+  },
+  {
+    "name": "20150921_131346_image956.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 7,
+    "max_id": 7,
+    "contiguous": true,
+    "min_area": 193,
+    "total_area": 3593
+  },
+  {
+    "name": "20150919_174151_image141.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 119,
+    "max_id": 119,
+    "contiguous": true,
+    "min_area": 88,
+    "total_area": 51886
+  },
+  {
+    "name": "20150921_132038_image71.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 45,
+    "max_id": 45,
+    "contiguous": true,
+    "min_area": 29,
+    "total_area": 12534
+  },
+  {
+    "name": "20150921_131234_image406.png",
+    "group": "20150921_131234",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 53,
+    "max_id": 53,
+    "contiguous": true,
+    "min_area": 143,
+    "total_area": 24782
+  },
+  {
+    "name": "20150921_132038_image916.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 6,
+    "max_id": 6,
+    "contiguous": true,
+    "min_area": 199,
+    "total_area": 3407
+  },
+  {
+    "name": "20150919_174730_image646.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 44,
+    "max_id": 44,
+    "contiguous": true,
+    "min_area": 89,
+    "total_area": 18981
+  },
+  {
+    "name": "20150921_131729_image391.png",
+    "group": "20150921_131729",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 17,
+    "max_id": 17,
+    "contiguous": true,
+    "min_area": 254,
+    "total_area": 15517
+  },
+  {
+    "name": "20150919_174730_image911.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 72,
+    "max_id": 72,
+    "contiguous": true,
+    "min_area": 135,
+    "total_area": 24993
+  },
+  {
+    "name": "20150921_132038_image1371.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 26,
+    "max_id": 26,
+    "contiguous": true,
+    "min_area": 86,
+    "total_area": 13494
+  },
+  {
+    "name": "20150921_131833_image156.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 30,
+    "max_id": 30,
+    "contiguous": true,
+    "min_area": 356,
+    "total_area": 25165
+  },
+  {
+    "name": "20150921_131833_image421.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 44,
+    "max_id": 44,
+    "contiguous": true,
+    "min_area": 196,
+    "total_area": 25701
+  },
+  {
+    "name": "20150919_174730_image491.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 66,
+    "max_id": 66,
+    "contiguous": true,
+    "min_area": 87,
+    "total_area": 29314
+  },
+  {
+    "name": "20150919_174151_image41.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 99,
+    "max_id": 99,
+    "contiguous": true,
+    "min_area": 84,
+    "total_area": 45627
+  },
+  {
+    "name": "20150921_131453_image176.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 46,
+    "max_id": 46,
+    "contiguous": true,
+    "min_area": 169,
+    "total_area": 32960
+  },
+  {
+    "name": "20150921_131729_image806.png",
+    "group": "20150921_131729",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 48,
+    "max_id": 48,
+    "contiguous": true,
+    "min_area": 240,
+    "total_area": 50533
+  },
+  {
+    "name": "20150919_174730_image26.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 30,
+    "max_id": 30,
+    "contiguous": true,
+    "min_area": 30,
+    "total_area": 16227
+  },
+  {
+    "name": "20150921_131234_image576.png",
+    "group": "20150921_131234",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 15,
+    "max_id": 15,
+    "contiguous": true,
+    "min_area": 120,
+    "total_area": 7742
+  },
+  {
+    "name": "20150921_131346_image856.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 23,
+    "max_id": 23,
+    "contiguous": true,
+    "min_area": 264,
+    "total_area": 14636
+  },
+  {
+    "name": "20150921_131729_image291.png",
+    "group": "20150921_131729",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 39,
+    "max_id": 39,
+    "contiguous": true,
+    "min_area": 136,
+    "total_area": 31970
+  },
+  {
+    "name": "20150919_174730_image811.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 54,
+    "max_id": 54,
+    "contiguous": true,
+    "min_area": 79,
+    "total_area": 30964
+  },
+  {
+    "name": "20150921_131346_image226.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 54,
+    "max_id": 54,
+    "contiguous": true,
+    "min_area": 198,
+    "total_area": 53516
+  },
+  {
+    "name": "20150921_131346_image1051.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 3,
+    "max_id": 3,
+    "contiguous": true,
+    "min_area": 188,
+    "total_area": 2086
+  },
+  {
+    "name": "20150921_131234_image476.png",
+    "group": "20150921_131234",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 63,
+    "max_id": 63,
+    "contiguous": true,
+    "min_area": 106,
+    "total_area": 34364
+  },
+  {
+    "name": "20150921_131346_image756.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 61,
+    "max_id": 61,
+    "contiguous": true,
+    "min_area": 204,
+    "total_area": 32661
+  },
+  {
+    "name": "20150921_132038_image26.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 29,
+    "max_id": 29,
+    "contiguous": true,
+    "min_area": 130,
+    "total_area": 13561
+  },
+  {
+    "name": "20150919_174730_image1331.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 82,
+    "max_id": 82,
+    "contiguous": true,
+    "min_area": 109,
+    "total_area": 42504
+  },
+  {
+    "name": "20150921_131833_image31.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 26,
+    "max_id": 26,
+    "contiguous": true,
+    "min_area": 62,
+    "total_area": 14301
+  },
+  {
+    "name": "20150921_132038_image891.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 12,
+    "max_id": 12,
+    "contiguous": true,
+    "min_area": 153,
+    "total_area": 7926
+  },
+  {
+    "name": "20150921_131625_image686.png",
+    "group": "20150921_131625",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 37,
+    "max_id": 37,
+    "contiguous": true,
+    "min_area": 189,
+    "total_area": 22772
+  },
+  {
+    "name": "20150921_131625_image1051.png",
+    "group": "20150921_131625",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 53,
+    "max_id": 53,
+    "contiguous": true,
+    "min_area": 150,
+    "total_area": 39471
+  },
+  {
+    "name": "20150919_174730_image96.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 7,
+    "max_id": 7,
+    "contiguous": true,
+    "min_area": 166,
+    "total_area": 2116
+  },
+  {
+    "name": "20150919_174730_image351.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 34,
+    "max_id": 34,
+    "contiguous": true,
+    "min_area": 126,
+    "total_area": 10940
+  },
+  {
+    "name": "20150921_131833_image546.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 59,
+    "max_id": 59,
+    "contiguous": true,
+    "min_area": 88,
+    "total_area": 27995
+  },
+  {
+    "name": "20150921_131833_image391.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 30,
+    "max_id": 30,
+    "contiguous": true,
+    "min_area": 53,
+    "total_area": 10139
+  },
+  {
+    "name": "20150919_174151_image431.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 94,
+    "max_id": 94,
+    "contiguous": true,
+    "min_area": 104,
+    "total_area": 61901
+  },
+  {
+    "name": "20150921_131453_image831.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 54,
+    "max_id": 54,
+    "contiguous": true,
+    "min_area": 272,
+    "total_area": 38387
+  },
+  {
+    "name": "20150921_131625_image851.png",
+    "group": "20150921_131625",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 95,
+    "max_id": 95,
+    "contiguous": true,
+    "min_area": 85,
+    "total_area": 53831
+  },
+  {
+    "name": "20150921_131453_image1086.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 45,
+    "max_id": 45,
+    "contiguous": true,
+    "min_area": 138,
+    "total_area": 29244
+  },
+  {
+    "name": "20150919_174151_image166.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 117,
+    "max_id": 117,
+    "contiguous": true,
+    "min_area": 105,
+    "total_area": 63157
+  },
+  {
+    "name": "20150921_131346_image1006.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 4,
+    "max_id": 4,
+    "contiguous": true,
+    "min_area": 220,
+    "total_area": 2702
+  },
+  {
+    "name": "20150921_132038_image96.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 52,
+    "max_id": 52,
+    "contiguous": true,
+    "min_area": 47,
+    "total_area": 14899
+  },
+  {
+    "name": "20150919_174730_image251.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 1,
+    "max_id": 1,
+    "contiguous": true,
+    "min_area": 307,
+    "total_area": 307
+  },
+  {
+    "name": "20150921_131833_image446.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 48,
+    "max_id": 48,
+    "contiguous": true,
+    "min_area": 122,
+    "total_area": 34036
+  },
+  {
+    "name": "20150921_131453_image201.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 63,
+    "max_id": 63,
+    "contiguous": true,
+    "min_area": 113,
+    "total_area": 42162
+  },
+  {
+    "name": "20150921_131453_image11.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 53,
+    "max_id": 53,
+    "contiguous": true,
+    "min_area": 82,
+    "total_area": 23819
+  },
+  {
+    "name": "20150921_132038_image161.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 66,
+    "max_id": 66,
+    "contiguous": true,
+    "min_area": 43,
+    "total_area": 13931
+  },
+  {
+    "name": "20150921_131625_image906.png",
+    "group": "20150921_131625",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 80,
+    "max_id": 80,
+    "contiguous": true,
+    "min_area": 127,
+    "total_area": 41426
+  },
+  {
+    "name": "20150919_174151_image66.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 108,
+    "max_id": 108,
+    "contiguous": true,
+    "min_area": 80,
+    "total_area": 52576
+  },
+  {
+    "name": "20150921_131453_image731.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 30,
+    "max_id": 30,
+    "contiguous": true,
+    "min_area": 258,
+    "total_area": 21559
+  },
+  {
+    "name": "20150919_174730_image306.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 24,
+    "max_id": 24,
+    "contiguous": true,
+    "min_area": 82,
+    "total_area": 6187
+  },
+  {
+    "name": "20150919_174730_image151.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 14,
+    "max_id": 14,
+    "contiguous": true,
+    "min_area": 97,
+    "total_area": 4644
+  },
+  {
+    "name": "20150921_131833_image346.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 29,
+    "max_id": 29,
+    "contiguous": true,
+    "min_area": 187,
+    "total_area": 15209
+  },
+  {
+    "name": "20150921_131453_image101.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 47,
+    "max_id": 47,
+    "contiguous": true,
+    "min_area": 138,
+    "total_area": 30147
+  },
+  {
+    "name": "20150921_131346_image31.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 57,
+    "max_id": 57,
+    "contiguous": true,
+    "min_area": 192,
+    "total_area": 35597
+  },
+  {
+    "name": "20150921_131234_image236.png",
+    "group": "20150921_131234",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 40,
+    "max_id": 40,
+    "contiguous": true,
+    "min_area": 107,
+    "total_area": 16461
+  },
+  {
+    "name": "20150919_174151_image656.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 61,
+    "max_id": 61,
+    "contiguous": true,
+    "min_area": 213,
+    "total_area": 78147
+  },
+  {
+    "name": "20150921_131625_image806.png",
+    "group": "20150921_131625",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 80,
+    "max_id": 80,
+    "contiguous": true,
+    "min_area": 121,
+    "total_area": 45041
+  },
+  {
+    "name": "20150919_174730_image206.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 7,
+    "max_id": 7,
+    "contiguous": true,
+    "min_area": 252,
+    "total_area": 2944
+  },
+  {
+    "name": "20150921_131625_image711.png",
+    "group": "20150921_131625",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 27,
+    "max_id": 27,
+    "contiguous": true,
+    "min_area": 150,
+    "total_area": 12710
+  },
+  {
+    "name": "20150921_131234_image31.png",
+    "group": "20150921_131234",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 74,
+    "max_id": 74,
+    "contiguous": true,
+    "min_area": 99,
+    "total_area": 33888
+  },
+  {
+    "name": "20150921_131453_image81.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 35,
+    "max_id": 35,
+    "contiguous": true,
+    "min_area": 220,
+    "total_area": 20004
+  },
+  {
+    "name": "20150921_131833_image56.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 26,
+    "max_id": 26,
+    "contiguous": true,
+    "min_area": 65,
+    "total_area": 10770
+  },
+  {
+    "name": "20150921_131346_image951.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 8,
+    "max_id": 8,
+    "contiguous": true,
+    "min_area": 324,
+    "total_area": 4500
+  },
+  {
+    "name": "20150921_132038_image116.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 76,
+    "max_id": 76,
+    "contiguous": true,
+    "min_area": 41,
+    "total_area": 15392
+  },
+  {
+    "name": "20150921_131625_image31.png",
+    "group": "20150921_131625",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 61,
+    "max_id": 61,
+    "contiguous": true,
+    "min_area": 114,
+    "total_area": 45999
+  },
+  {
+    "name": "20150921_131234_image401.png",
+    "group": "20150921_131234",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 56,
+    "max_id": 56,
+    "contiguous": true,
+    "min_area": 143,
+    "total_area": 26482
+  },
+  {
+    "name": "20150919_174730_image376.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 39,
+    "max_id": 39,
+    "contiguous": true,
+    "min_area": 123,
+    "total_area": 13947
+  },
+  {
+    "name": "20150921_131833_image151.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 22,
+    "max_id": 22,
+    "contiguous": true,
+    "min_area": 96,
+    "total_area": 17300
+  },
+  {
+    "name": "20150921_132038_image911.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 6,
+    "max_id": 6,
+    "contiguous": true,
+    "min_area": 64,
+    "total_area": 3800
+  },
+  {
+    "name": "20150919_174730_image106.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 6,
+    "max_id": 6,
+    "contiguous": true,
+    "min_area": 161,
+    "total_area": 2178
+  },
+  {
+    "name": "20150921_131453_image171.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 43,
+    "max_id": 43,
+    "contiguous": true,
+    "min_area": 139,
+    "total_area": 31818
+  },
+  {
+    "name": "20150919_174730_image21.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 29,
+    "max_id": 29,
+    "contiguous": true,
+    "min_area": 134,
+    "total_area": 16189
+  },
+  {
+    "name": "20150921_132038_image551.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 36,
+    "max_id": 36,
+    "contiguous": true,
+    "min_area": 117,
+    "total_area": 21966
+  },
+  {
+    "name": "20150921_131234_image571.png",
+    "group": "20150921_131234",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 14,
+    "max_id": 14,
+    "contiguous": true,
+    "min_area": 74,
+    "total_area": 7593
+  },
+  {
+    "name": "20150921_131346_image851.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 26,
+    "max_id": 26,
+    "contiguous": true,
+    "min_area": 104,
+    "total_area": 14283
+  },
+  {
+    "name": "20150921_131346_image316.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 45,
+    "max_id": 45,
+    "contiguous": true,
+    "min_area": 142,
+    "total_area": 48958
+  },
+  {
+    "name": "20150919_174730_image276.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 14,
+    "max_id": 14,
+    "contiguous": true,
+    "min_area": 122,
+    "total_area": 3095
+  },
+  {
+    "name": "20150921_131453_image36.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 47,
+    "max_id": 47,
+    "contiguous": true,
+    "min_area": 116,
+    "total_area": 29911
+  },
+  {
+    "name": "20150921_131625_image511.png",
+    "group": "20150921_131625",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 98,
+    "max_id": 98,
+    "contiguous": true,
+    "min_area": 134,
+    "total_area": 77244
+  },
+  {
+    "name": "20150921_131234_image626.png",
+    "group": "20150921_131234",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 10,
+    "max_id": 10,
+    "contiguous": true,
+    "min_area": 94,
+    "total_area": 3549
+  },
+  {
+    "name": "20150921_131346_image906.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 24,
+    "max_id": 24,
+    "contiguous": true,
+    "min_area": 249,
+    "total_area": 17167
+  },
+  {
+    "name": "20150921_132038_image21.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 30,
+    "max_id": 30,
+    "contiguous": true,
+    "min_area": 120,
+    "total_area": 13949
+  },
+  {
+    "name": "20150919_174730_image176.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 9,
+    "max_id": 9,
+    "contiguous": true,
+    "min_area": 117,
+    "total_area": 2474
+  },
+  {
+    "name": "20150921_132038_image1056.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 13,
+    "max_id": 13,
+    "contiguous": true,
+    "min_area": 197,
+    "total_area": 6703
+  },
+  {
+    "name": "20150921_131833_image106.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 16,
+    "max_id": 16,
+    "contiguous": true,
+    "min_area": 120,
+    "total_area": 10261
+  },
+  {
+    "name": "20150919_174730_image441.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 49,
+    "max_id": 49,
+    "contiguous": true,
+    "min_area": 124,
+    "total_area": 20831
+  },
+  {
+    "name": "20150921_131625_image681.png",
+    "group": "20150921_131625",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 33,
+    "max_id": 33,
+    "contiguous": true,
+    "min_area": 276,
+    "total_area": 20751
+  },
+  {
+    "name": "20150919_174730_image91.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 7,
+    "max_id": 7,
+    "contiguous": true,
+    "min_area": 184,
+    "total_area": 1837
+  },
+  {
+    "name": "20150921_131346_image56.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 60,
+    "max_id": 60,
+    "contiguous": true,
+    "min_area": 8,
+    "total_area": 44543
+  },
+  {
+    "name": "20150921_131346_image386.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 48,
+    "max_id": 48,
+    "contiguous": true,
+    "min_area": 147,
+    "total_area": 41020
+  },
+  {
+    "name": "20150921_131833_image276.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 48,
+    "max_id": 48,
+    "contiguous": true,
+    "min_area": 53,
+    "total_area": 25531
+  },
+  {
+    "name": "20150921_131833_image541.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 60,
+    "max_id": 60,
+    "contiguous": true,
+    "min_area": 108,
+    "total_area": 35119
+  },
+  {
+    "name": "20150921_131625_image1101.png",
+    "group": "20150921_131625",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 50,
+    "max_id": 50,
+    "contiguous": true,
+    "min_area": 123,
+    "total_area": 37248
+  },
+  {
+    "name": "20150921_131234_image56.png",
+    "group": "20150921_131234",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 37,
+    "max_id": 37,
+    "contiguous": true,
+    "min_area": 191,
+    "total_area": 17598
+  },
+  {
+    "name": "20150921_131346_image976.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 5,
+    "max_id": 5,
+    "contiguous": true,
+    "min_area": 351,
+    "total_area": 2962
+  },
+  {
+    "name": "20150921_131453_image1081.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 52,
+    "max_id": 52,
+    "contiguous": true,
+    "min_area": 36,
+    "total_area": 33109
+  },
+  {
+    "name": "20150919_174151_image161.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 123,
+    "max_id": 123,
+    "contiguous": true,
+    "min_area": 87,
+    "total_area": 54338
+  },
+  {
+    "name": "20150921_131346_image1001.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 4,
+    "max_id": 4,
+    "contiguous": true,
+    "min_area": 220,
+    "total_area": 2579
+  },
+  {
+    "name": "20150921_132038_image91.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 41,
+    "max_id": 41,
+    "contiguous": true,
+    "min_area": 48,
+    "total_area": 11282
+  },
+  {
+    "name": "20150921_131346_image706.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 68,
+    "max_id": 68,
+    "contiguous": true,
+    "min_area": 146,
+    "total_area": 35528
+  },
+  {
+    "name": "20150919_174730_image666.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 54,
+    "max_id": 54,
+    "contiguous": true,
+    "min_area": 93,
+    "total_area": 23366
+  },
+  {
+    "name": "20150921_131234_image596.png",
+    "group": "20150921_131234",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 13,
+    "max_id": 13,
+    "contiguous": true,
+    "min_area": 198,
+    "total_area": 6034
+  },
+  {
+    "name": "20150921_131625_image1001.png",
+    "group": "20150921_131625",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 60,
+    "max_id": 60,
+    "contiguous": true,
+    "min_area": 146,
+    "total_area": 40409
+  },
+  {
+    "name": "20150919_174151_image61.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 107,
+    "max_id": 107,
+    "contiguous": true,
+    "min_area": 97,
+    "total_area": 52086
+  },
+  {
+    "name": "20150921_131625_image636.png",
+    "group": "20150921_131625",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 46,
+    "max_id": 46,
+    "contiguous": true,
+    "min_area": 167,
+    "total_area": 35012
+  },
+  {
+    "name": "20150921_131453_image196.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 55,
+    "max_id": 55,
+    "contiguous": true,
+    "min_area": 175,
+    "total_area": 37267
+  },
+  {
+    "name": "20150921_131729_image826.png",
+    "group": "20150921_131729",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 46,
+    "max_id": 46,
+    "contiguous": true,
+    "min_area": 215,
+    "total_area": 35718
+  },
+  {
+    "name": "20150919_174730_image46.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 12,
+    "max_id": 12,
+    "contiguous": true,
+    "min_area": 293,
+    "total_area": 5951
+  },
+  {
+    "name": "20150919_174151_image216.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 94,
+    "max_id": 94,
+    "contiguous": true,
+    "min_area": 116,
+    "total_area": 54929
+  },
+  {
+    "name": "20150921_131346_image876.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 37,
+    "max_id": 37,
+    "contiguous": true,
+    "min_area": 104,
+    "total_area": 19270
+  },
+  {
+    "name": "20150919_174730_image301.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 23,
+    "max_id": 23,
+    "contiguous": true,
+    "min_area": 113,
+    "total_area": 5923
+  },
+  {
+    "name": "20150921_132038_image1446.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 9,
+    "max_id": 9,
+    "contiguous": true,
+    "min_area": 238,
+    "total_area": 4944
+  },
+  {
+    "name": "20150919_174730_image566.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 76,
+    "max_id": 76,
+    "contiguous": true,
+    "min_area": 103,
+    "total_area": 33187
+  },
+  {
+    "name": "20150921_131833_image341.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 22,
+    "max_id": 22,
+    "contiguous": true,
+    "min_area": 190,
+    "total_area": 12717
+  },
+  {
+    "name": "20150919_174151_image286.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 94,
+    "max_id": 94,
+    "contiguous": true,
+    "min_area": 162,
+    "total_area": 71020
+  },
+  {
+    "name": "20150921_132245_image501.png",
+    "group": "20150921_132245",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 41,
+    "max_id": 41,
+    "contiguous": true,
+    "min_area": 89,
+    "total_area": 21899
+  },
+  {
+    "name": "20150921_131234_image231.png",
+    "group": "20150921_131234",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 58,
+    "max_id": 58,
+    "contiguous": true,
+    "min_area": 65,
+    "total_area": 22336
+  },
+  {
+    "name": "20150921_131625_image801.png",
+    "group": "20150921_131625",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 73,
+    "max_id": 73,
+    "contiguous": true,
+    "min_area": 130,
+    "total_area": 42481
+  },
+  {
+    "name": "20150919_174730_image6.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 36,
+    "max_id": 36,
+    "contiguous": true,
+    "min_area": 2,
+    "total_area": 19789
+  },
+  {
+    "name": "20150921_131346_image1071.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 5,
+    "max_id": 5,
+    "contiguous": true,
+    "min_area": 258,
+    "total_area": 3017
+  },
+  {
+    "name": "20150921_131833_image6.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 25,
+    "max_id": 25,
+    "contiguous": true,
+    "min_area": 127,
+    "total_area": 11161
+  },
+  {
+    "name": "20150919_174151_image116.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 106,
+    "max_id": 106,
+    "contiguous": true,
+    "min_area": 175,
+    "total_area": 59508
+  },
+  {
+    "name": "20150921_131346_image776.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 59,
+    "max_id": 59,
+    "contiguous": true,
+    "min_area": 299,
+    "total_area": 49737
+  },
+  {
+    "name": "20150921_132038_image46.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 29,
+    "max_id": 29,
+    "contiguous": true,
+    "min_area": 156,
+    "total_area": 13814
+  },
+  {
+    "name": "20150919_174730_image201.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 7,
+    "max_id": 7,
+    "contiguous": true,
+    "min_area": 233,
+    "total_area": 2737
+  },
+  {
+    "name": "20150921_131729_image366.png",
+    "group": "20150921_131729",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 38,
+    "max_id": 38,
+    "contiguous": true,
+    "min_area": 166,
+    "total_area": 29386
+  },
+  {
+    "name": "20150921_131833_image51.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 23,
+    "max_id": 23,
+    "contiguous": true,
+    "min_area": 121,
+    "total_area": 13411
+  },
+  {
+    "name": "20150921_131453_image951.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 54,
+    "max_id": 54,
+    "contiguous": true,
+    "min_area": 67,
+    "total_area": 32950
+  },
+  {
+    "name": "20150919_174151_image16.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 96,
+    "max_id": 96,
+    "contiguous": true,
+    "min_area": 101,
+    "total_area": 40072
+  },
+  {
+    "name": "20150921_132038_image111.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 76,
+    "max_id": 76,
+    "contiguous": true,
+    "min_area": 26,
+    "total_area": 14809
+  },
+  {
+    "name": "20150921_132245_image401.png",
+    "group": "20150921_132245",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 34,
+    "max_id": 34,
+    "contiguous": true,
+    "min_area": 106,
+    "total_area": 13420
+  },
+  {
+    "name": "20150921_131346_image1126.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 14,
+    "max_id": 14,
+    "contiguous": true,
+    "min_area": 266,
+    "total_area": 10063
+  },
+  {
+    "name": "20150921_131346_image146.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 50,
+    "max_id": 50,
+    "contiguous": true,
+    "min_area": 113,
+    "total_area": 35934
+  },
+  {
+    "name": "20150921_131346_image411.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 68,
+    "max_id": 68,
+    "contiguous": true,
+    "min_area": 129,
+    "total_area": 49098
+  },
+  {
+    "name": "20150921_131453_image1201.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 49,
+    "max_id": 49,
+    "contiguous": true,
+    "min_area": 75,
+    "total_area": 34601
+  },
+  {
+    "name": "20150921_132245_image1001.png",
+    "group": "20150921_132245",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 7,
+    "max_id": 7,
+    "contiguous": true,
+    "min_area": 198,
+    "total_area": 2866
+  },
+  {
+    "name": "20150919_174730_image101.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 8,
+    "max_id": 8,
+    "contiguous": true,
+    "min_area": 159,
+    "total_area": 2504
+  },
+  {
+    "name": "20150919_174151_image186.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 100,
+    "max_id": 100,
+    "contiguous": true,
+    "min_area": 70,
+    "total_area": 47568
+  },
+  {
+    "name": "20150921_132245_image301.png",
+    "group": "20150921_132245",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 37,
+    "max_id": 37,
+    "contiguous": true,
+    "min_area": 149,
+    "total_area": 15608
+  },
+  {
+    "name": "20150921_131346_image1026.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 4,
+    "max_id": 4,
+    "contiguous": true,
+    "min_area": 235,
+    "total_area": 2554
+  },
+  {
+    "name": "20150921_131833_image201.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 40,
+    "max_id": 40,
+    "contiguous": true,
+    "min_area": 140,
+    "total_area": 26692
+  },
+  {
+    "name": "20150921_131346_image311.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 47,
+    "max_id": 47,
+    "contiguous": true,
+    "min_area": 186,
+    "total_area": 44776
+  },
+  {
+    "name": "20150919_174730_image271.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 17,
+    "max_id": 17,
+    "contiguous": true,
+    "min_area": 87,
+    "total_area": 3521
+  },
+  {
+    "name": "20150921_132038_image276.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 40,
+    "max_id": 40,
+    "contiguous": true,
+    "min_area": 141,
+    "total_area": 24413
+  },
+  {
+    "name": "20150921_131453_image1101.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 34,
+    "max_id": 34,
+    "contiguous": true,
+    "min_area": 208,
+    "total_area": 24886
+  },
+  {
+    "name": "20150921_131833_image466.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 55,
+    "max_id": 55,
+    "contiguous": true,
+    "min_area": 94,
+    "total_area": 27003
+  },
+  {
+    "name": "20150921_131453_image221.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 48,
+    "max_id": 48,
+    "contiguous": true,
+    "min_area": 309,
+    "total_area": 46619
+  },
+  {
+    "name": "20150921_131453_image31.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 47,
+    "max_id": 47,
+    "contiguous": true,
+    "min_area": 144,
+    "total_area": 23843
+  },
+  {
+    "name": "20150921_131729_image166.png",
+    "group": "20150921_131729",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 10,
+    "max_id": 10,
+    "contiguous": true,
+    "min_area": 211,
+    "total_area": 7478
+  },
+  {
+    "name": "20150921_132245_image1166.png",
+    "group": "20150921_132245",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 22,
+    "max_id": 22,
+    "contiguous": true,
+    "min_area": 274,
+    "total_area": 13375
+  },
+  {
+    "name": "20150919_174151_image86.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 101,
+    "max_id": 101,
+    "contiguous": true,
+    "min_area": 96,
+    "total_area": 45369
+  },
+  {
+    "name": "20150921_132245_image201.png",
+    "group": "20150921_132245",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 35,
+    "max_id": 35,
+    "contiguous": true,
+    "min_area": 183,
+    "total_area": 15503
+  },
+  {
+    "name": "20150921_131833_image101.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 20,
+    "max_id": 20,
+    "contiguous": true,
+    "min_area": 123,
+    "total_area": 14161
+  },
+  {
+    "name": "20150919_174730_image171.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 9,
+    "max_id": 9,
+    "contiguous": true,
+    "min_area": 156,
+    "total_area": 2585
+  },
+  {
+    "name": "20150921_131833_image366.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 31,
+    "max_id": 31,
+    "contiguous": true,
+    "min_area": 130,
+    "total_area": 13431
+  },
+  {
+    "name": "20150921_131346_image51.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 66,
+    "max_id": 66,
+    "contiguous": true,
+    "min_area": 8,
+    "total_area": 50624
+  },
+  {
+    "name": "20150919_174151_image676.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 75,
+    "max_id": 75,
+    "contiguous": true,
+    "min_area": 189,
+    "total_area": 89330
+  },
+  {
+    "name": "20150921_131833_image271.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 49,
+    "max_id": 49,
+    "contiguous": true,
+    "min_area": 53,
+    "total_area": 22999
+  },
+  {
+    "name": "20150919_174730_image226.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 6,
+    "max_id": 6,
+    "contiguous": true,
+    "min_area": 214,
+    "total_area": 2766
+  },
+  {
+    "name": "20150921_131729_image656.png",
+    "group": "20150921_131729",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 45,
+    "max_id": 45,
+    "contiguous": true,
+    "min_area": 264,
+    "total_area": 37655
+  },
+  {
+    "name": "20150921_131346_image6.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 58,
+    "max_id": 58,
+    "contiguous": true,
+    "min_area": 184,
+    "total_area": 33051
+  },
+  {
+    "name": "20150921_131833_image76.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 23,
+    "max_id": 23,
+    "contiguous": true,
+    "min_area": 240,
+    "total_area": 13948
+  },
+  {
+    "name": "20150921_131625_image1096.png",
+    "group": "20150921_131625",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 47,
+    "max_id": 47,
+    "contiguous": true,
+    "min_area": 240,
+    "total_area": 36606
+  },
+  {
+    "name": "20150921_131346_image971.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 4,
+    "max_id": 4,
+    "contiguous": true,
+    "min_area": 296,
+    "total_area": 2928
+  },
+  {
+    "name": "20150921_132038_image136.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 67,
+    "max_id": 67,
+    "contiguous": true,
+    "min_area": 31,
+    "total_area": 15492
+  },
+  {
+    "name": "20150921_131833_image326.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 28,
+    "max_id": 28,
+    "contiguous": true,
+    "min_area": 107,
+    "total_area": 12031
+  },
+  {
+    "name": "20150919_174730_image396.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 47,
+    "max_id": 47,
+    "contiguous": true,
+    "min_area": 135,
+    "total_area": 16899
+  },
+  {
+    "name": "20150921_131346_image701.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 67,
+    "max_id": 67,
+    "contiguous": true,
+    "min_area": 108,
+    "total_area": 35489
+  },
+  {
+    "name": "20150921_131833_image171.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 43,
+    "max_id": 43,
+    "contiguous": true,
+    "min_area": 124,
+    "total_area": 28533
+  },
+  {
+    "name": "20150921_132038_image666.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 30,
+    "max_id": 30,
+    "contiguous": true,
+    "min_area": 86,
+    "total_area": 17752
+  },
+  {
+    "name": "20150921_132038_image931.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 11,
+    "max_id": 11,
+    "contiguous": true,
+    "min_area": 287,
+    "total_area": 7192
+  },
+  {
+    "name": "20150921_132038_image1006.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 16,
+    "max_id": 16,
+    "contiguous": true,
+    "min_area": 93,
+    "total_area": 10822
+  },
+  {
+    "name": "20150919_174730_image126.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 9,
+    "max_id": 9,
+    "contiguous": true,
+    "min_area": 207,
+    "total_area": 3007
+  },
+  {
+    "name": "20150921_131453_image611.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 21,
+    "max_id": 21,
+    "contiguous": true,
+    "min_area": 118,
+    "total_area": 10007
+  },
+  {
+    "name": "20150921_131729_image556.png",
+    "group": "20150921_131729",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 34,
+    "max_id": 34,
+    "contiguous": true,
+    "min_area": 248,
+    "total_area": 27940
+  },
+  {
+    "name": "20150919_174730_image41.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 16,
+    "max_id": 16,
+    "contiguous": true,
+    "min_area": 146,
+    "total_area": 8791
+  },
+  {
+    "name": "20150921_131234_image591.png",
+    "group": "20150921_131234",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 10,
+    "max_id": 10,
+    "contiguous": true,
+    "min_area": 135,
+    "total_area": 4702
+  },
+  {
+    "name": "20150919_174151_image211.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 93,
+    "max_id": 93,
+    "contiguous": true,
+    "min_area": 89,
+    "total_area": 55657
+  },
+  {
+    "name": "20150921_132038_image1441.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 9,
+    "max_id": 9,
+    "contiguous": true,
+    "min_area": 217,
+    "total_area": 4261
+  },
+  {
+    "name": "20150919_174151_image741.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 62,
+    "max_id": 62,
+    "contiguous": true,
+    "min_area": 111,
+    "total_area": 53554
+  },
+  {
+    "name": "20150919_174730_image296.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 20,
+    "max_id": 20,
+    "contiguous": true,
+    "min_area": 97,
+    "total_area": 4558
+  },
+  {
+    "name": "20150921_131453_image1126.png",
+    "group": "20150921_131453",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 38,
+    "max_id": 38,
+    "contiguous": true,
+    "min_area": 157,
+    "total_area": 32361
+  },
+  {
+    "name": "20150921_131234_image646.png",
+    "group": "20150921_131234",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 10,
+    "max_id": 10,
+    "contiguous": true,
+    "min_area": 221,
+    "total_area": 5747
+  },
+  {
+    "name": "20150919_174730_image1.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 33,
+    "max_id": 33,
+    "contiguous": true,
+    "min_area": 56,
+    "total_area": 18872
+  },
+  {
+    "name": "20150921_131346_image926.png",
+    "group": "20150921_131346",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 11,
+    "max_id": 11,
+    "contiguous": true,
+    "min_area": 149,
+    "total_area": 5662
+  },
+  {
+    "name": "20150921_131833_image1.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 26,
+    "max_id": 26,
+    "contiguous": true,
+    "min_area": 264,
+    "total_area": 17811
+  },
+  {
+    "name": "20150919_174151_image111.png",
+    "group": "20150919_174151",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 114,
+    "max_id": 114,
+    "contiguous": true,
+    "min_area": 56,
+    "total_area": 42106
+  },
+  {
+    "name": "20150921_132038_image41.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 30,
+    "max_id": 30,
+    "contiguous": true,
+    "min_area": 110,
+    "total_area": 16178
+  },
+  {
+    "name": "20150921_132038_image1076.png",
+    "group": "20150921_132038",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 13,
+    "max_id": 13,
+    "contiguous": true,
+    "min_area": 185,
+    "total_area": 6277
+  },
+  {
+    "name": "20150921_131833_image126.png",
+    "group": "20150921_131833",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 4,
+    "max_id": 4,
+    "contiguous": true,
+    "min_area": 293,
+    "total_area": 1851
+  },
+  {
+    "name": "20150919_174730_image196.png",
+    "group": "20150919_174730",
+    "shape": [
+      1280,
+      720
+    ],
+    "dtype": "uint8",
+    "count": 7,
+    "max_id": 7,
+    "contiguous": true,
+    "min_area": 227,
+    "total_area": 2528
+  }
+]

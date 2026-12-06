@@ -1,0 +1,18 @@
+{
+  "tile_size": 720,
+  "overlap": 0.22,
+  "iou": 0.6,
+  "global_iou": 0.5,
+  "border_margin": 2.0,
+  "edge_ios": 0.8,
+  "max_det": 500,
+  "candidate_confidence": 0.01,
+  "id": "s_full",
+  "weights": "runs/detector_s_tiled/weights/best.pt",
+  "inference_mode": "full",
+  "imgsz": 960,
+  "deployment_weights": "runs/detector_s_tiled/weights/best.pt",
+  "weights_sha256": "6b704ea3b665d4bf381fe68bae5565424950777389b16c645c3b92bd5d7acc8f",
+  "confidence": 0.35,
+  "selected_on": "Two validation sequences, sequence-macro count MAE; no test inputs"
+}

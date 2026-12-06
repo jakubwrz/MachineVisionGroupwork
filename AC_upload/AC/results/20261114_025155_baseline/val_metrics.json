@@ -1,0 +1,30 @@
+{
+  "hsv": {
+    "n_images": 3381,
+    "mae": 1.2664892043774032,
+    "rmse": 1.7501425978155476,
+    "bias": 0.40520556048506357,
+    "exact_accuracy": 0.30760130139012126,
+    "within_one": 0.6518781425613723,
+    "true_total": 10166,
+    "predicted_total": 11536.0,
+    "aggregate_relative_error": 0.13476293527444422
+  },
+  "constant_median": {
+    "n_images": 3381,
+    "mae": 1.7145814847678202,
+    "rmse": 2.0011088319308343,
+    "bias": -0.006802721088435374,
+    "exact_accuracy": 0.14344868382135462,
+    "within_one": 0.42886719905353443,
+    "true_total": 10166,
+    "predicted_total": 10143.0,
+    "aggregate_relative_error": 0.0022624434389140274
+  },
+  "parameters": {
+    "hue_limit": 30,
+    "min_area": 100,
+    "peak_distance": 14
+  },
+  "constant": 3
+}

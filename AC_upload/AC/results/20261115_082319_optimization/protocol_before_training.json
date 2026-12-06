@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "objective": "Improve orchard count accuracy without using either existing test set for selection.",
+  "prior_exposure": "Both internal and official test summaries were inspected in the previous development round. They are reused exploratory comparison sets, not a new blind test. Neither test images nor labels are used to train or calibrate this round.",
+  "split_manifest": "datasets/yolo/manifest.json",
+  "split_rule": "Keep all parent-level assignments unchanged: 466 train parents, 104 validation parents in two sequences, 100 internal test parents; official test331 excluded from development.",
+  "new_training_runs_max": 1,
+  "training": {
+    "initial_weights": "yolo11s.pt",
+    "initialization": "COCO pretrained; not the previously trained apple checkpoint",
+    "seed": 42,
+    "imgsz": 768,
+    "batch": 4,
+    "epochs_max": 50,
+    "patience": 10,
+    "optimizer": "AdamW",
+    "lr0": 0.0007,
+    "lrf": 0.05,
+    "weight_decay": 0.001,
+    "warmup_epochs": 3,
+    "cos_lr": true,
+    "mosaic": 0.25,
+    "close_mosaic": 10,
+    "mixup": 0,
+    "degrees": 7,
+    "translate": 0.075,
+    "scale": 0.25,
+    "fliplr": 0.5,
+    "flipud": 0.1,
+    "hsv_h": 0.015,
+    "hsv_s": 0.3,
+    "hsv_v": 0.3,
+    "checkpoint": "Single best.pt selected by training-time validation detection fitness; no manual epoch search"
+  },
+  "data_transform": {
+    "tile_size": 720,
+    "overlap": 0.22,
+    "include_full_images": true,
+    "cropped_labels": "Preserve every nonzero instance ID visible in each cropped original mask, with per-crop tight half-open boxes; never relabel from predictions.",
+    "parent_weighting": "Native720x1280 parents each yield one full view and two tiles. These are augmented views, NOT independent samples. Each epoch has1398 generated views versus466 baseline views; optimization is not compute-matched. Architecture, augmentation and training exposure effects are bundled, not causally disentangled.",
+    "validation": "Same deterministic views for detector early stopping only; final count calibration uses104 original parent images, one count each."
+  },
+  "candidates": [
+    {"id": "baseline_full", "weights": "runs/detector/weights/best.pt", "inference_mode": "full", "imgsz": 960},
+    {"id": "baseline_tiled", "weights": "runs/detector/weights/best.pt", "inference_mode": "tiled", "imgsz": 768},
+    {"id": "s_full", "weights": "runs/detector_s_tiled/weights/best.pt", "inference_mode": "full", "imgsz": 960},
+    {"id": "s_tiled", "weights": "runs/detector_s_tiled/weights/best.pt", "inference_mode": "tiled", "imgsz": 768}
+  ],
+  "fixed_inference": {"tile_size": 720, "overlap": 0.22, "iou": 0.6, "global_iou": 0.5, "border_margin": 2.0, "edge_ios": 0.8, "max_det": 500, "candidate_confidence": 0.01},
+  "confidence_grid": [0.15, 0.25, 0.35, 0.45, 0.55],
+  "selection": {
+    "primary": "Equal-weight mean of the two validation-sequence MAEs (not frame-weighted only)",
+    "threshold_ties": "Then lower image-weighted RMSE, then higher confidence",
+    "crossfit": "Choose confidence on sequence A and score B; reverse. Report mean held-sequence MAE as a calibration stress test, not independent model validation.",
+    "promotion": "Relative to identically crossfit baseline_full: at least5% MAE improvement in EACH held sequence, at least10% improvement in crossfit macro and aggregate MAE, and no aggregate RMSE regression. Deployment calibration must also beat frozen baseline_full conf0.35 aggregate MAE by at least10%, with neither sequence MAE nor aggregate RMSE worse. Otherwise retain original model as default and deliver candidate as experimental. These are engineering gates, not significance tests.",
+    "candidate_ties": "Among eligible candidates choose lower crossfit sequence-macro MAE, then crossfit aggregate RMSE, then fewer inference views. No additional tuning after seeing tests."
+  },
+  "edge_merge_rule": "Keep every positive-area crop box, including internal-edge fragments. After mapping to parent coordinates, global NMS uses IoU0.5; additionally merge cross-tile pairs when at least one box touches an internal edge within2pixels and intersection/minarea>=0.8. This avoids discarding both views of a seam apple; heavily overlapping distinct edge apples may still merge.",
+  "final_evaluation": "Freeze chosen configuration and its checkpoint SHA256 before evaluating existing test sets exactly once per frozen candidate to report baseline comparisons. No test-specific thresholds, retraining, or removing hard test examples.",
+  "stop_rule": "One new model fit and the listed finite validation comparisons only. Failure to improve is reported, not followed by unbounded test-driven searching.",
+  "limitations": "Only two validation sequences and no new independent dataset; near-frame correlation and sequence distribution shift remain. No guarantee against overfitting or universal improvement."
+}

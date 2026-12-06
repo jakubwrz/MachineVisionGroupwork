@@ -1,0 +1,50 @@
+{
+  "splits": {
+    "train": {
+      "images": 466,
+      "instances": 16658,
+      "groups": [
+        "20150919_174730",
+        "20150921_131234",
+        "20150921_131346",
+        "20150921_131625",
+        "20150921_131833",
+        "20150921_132038"
+      ],
+      "dates": [
+        "20150919",
+        "20150921"
+      ]
+    },
+    "val": {
+      "images": 104,
+      "instances": 3986,
+      "groups": [
+        "20150921_131453",
+        "20150921_132245"
+      ],
+      "dates": [
+        "20150921"
+      ]
+    },
+    "test": {
+      "images": 100,
+      "instances": 7539,
+      "groups": [
+        "20150919_174151",
+        "20150921_131729"
+      ],
+      "dates": [
+        "20150919",
+        "20150921"
+      ]
+    }
+  },
+  "warnings": [
+    "test is an INTERNAL holdout from labeled train, not the official test set.",
+    "Do not tune thresholds, hyperparameters, epochs, or checkpoints on either test set.",
+    "Group assignment balances only image counts; count distributions can differ substantially.",
+    "Hardlinked images share source bytes: never edit prepared images in place.",
+    "Sequence-disjoint only: same-date/cross-sequence orchard or tree overlap cannot be excluded from filenames."
+  ]
+}

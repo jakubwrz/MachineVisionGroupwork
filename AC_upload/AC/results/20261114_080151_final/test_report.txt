@@ -1,0 +1,122 @@
+﻿python.exe : test_pixel_hash_includes_shape_and_dtype (test_counting.AuditAlgorithmTests.test_pixel_hash_includes_shape
+_and_dtype) ... ok
+所在位置 行:1 字符: 129
++ ... ew($false); & 'C:\Users\30237\.dsh\dsh-runtimes\dsh-primary-runtime\d ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_pixel_hash...d_dtype) ... ok:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+test_policy_removal_and_lexicographic_representative (test_counting.AuditAlgorithmTests.test_policy_removal_and_lexicog
+raphic_representative) ... ok
+test_distinct_decision_rules (test_counting.DecodeTests.test_distinct_decision_rules) ... ok
+test_invalid_method (test_counting.DecodeTests.test_invalid_method) ... ok
+test_invalid_probability_values_and_dimensions (test_counting.DecodeTests.test_invalid_probability_values_and_dimension
+s) ... ok
+test_mixed_precision_probability_sum_tolerance (test_counting.DecodeTests.test_mixed_precision_probability_sum_toleranc
+e) ... ok
+test_one_hot_all_classes_and_batch_shape (test_counting.DecodeTests.test_one_hot_all_classes_and_batch_shape) ... ok
+test_rejects_wrong_class_dimension (test_counting.DecodeTests.test_rejects_wrong_class_dimension) ... ok
+test_tie_conventions (test_counting.DecodeTests.test_tie_conventions) ... ok
+test_augmentation_retains_label_and_tensor_contract (test_counting.FixtureDatasetTests.test_augmentation_retains_label_
+and_tensor_contract) ... ok
+test_missing_image_rejected (test_counting.FixtureDatasetTests.test_missing_image_rejected) ... ok
+test_official_test_json_order_and_integer_labels (test_counting.FixtureDatasetTests.test_official_test_json_order_and_i
+nteger_labels) ... ok
+test_out_of_range_count_rejected (test_counting.FixtureDatasetTests.test_out_of_range_count_rejected) ... ok
+test_policy_filters_train_val_but_preserves_full_officialtest (test_counting.FixtureDatasetTests.test_policy_filters_tr
+ain_val_but_preserves_full_officialtest) ... ok
+test_reproducible_audit_cli_and_overwrite_protection (test_counting.FixtureDatasetTests.test_reproducible_audit_cli_and
+_overwrite_protection) ... ok
+test_train_val_csv_order_and_rgb_tensor (test_counting.FixtureDatasetTests.test_train_val_csv_order_and_rgb_tensor) ...
+ ok
+test_unreadable_image_rejected (test_counting.FixtureDatasetTests.test_unreadable_image_rejected) ... ok
+test_actual_dataset_policy_counts_and_labels (test_counting.FrozenSplitPolicyTests.test_actual_dataset_policy_counts_an
+d_labels) ... ok
+test_no_known_cross_split_duplicates_after_policy (test_counting.FrozenSplitPolicyTests.test_no_known_cross_split_dupli
+cates_after_policy) ... ok
+test_policy_exactly_reproduces_from_audit_and_test_pixels (test_counting.FrozenSplitPolicyTests.test_policy_exactly_rep
+roduces_from_audit_and_test_pixels) ... ok
+test_policy_inputs_are_unchanged (test_counting.FrozenSplitPolicyTests.test_policy_inputs_are_unchanged) ... ok
+test_sorted_unique_policy_names_and_counts (test_counting.FrozenSplitPolicyTests.test_sorted_unique_policy_names_and_co
+unts) ... ok
+test_blank_grayscale_green_blue_are_background (test_counting.HSVTests.test_blank_grayscale_green_blue_are_background) 
+... ok
+test_hue_wraparound_and_hue_limit (test_counting.HSVTests.test_hue_wraparound_and_hue_limit) ... ok
+test_minimum_area_removes_small_region (test_counting.HSVTests.test_minimum_area_removes_small_region) ... ok
+test_resize_contract (test_counting.HSVTests.test_resize_contract) ... ok
+test_separate_red_circles_and_count_cap (test_counting.HSVTests.test_separate_red_circles_and_count_cap) ... ok
+test_all_split_labels_and_representative_image_contract (test_counting.InstalledDatasetTests.test_all_split_labels_and_
+representative_image_contract) ... ok
+test_infinite_actual_has_validation_error (test_counting.MetricsTests.test_infinite_actual_has_validation_error) ... ok
+test_invalid_vectors_are_rejected (test_counting.MetricsTests.test_invalid_vectors_are_rejected) ... ok
+test_known_metrics (test_counting.MetricsTests.test_known_metrics) ... ok
+test_rejects_empty_matrix (test_counting.MetricsTests.test_rejects_empty_matrix) ... ok
+test_rejects_matrix_instead_of_count_vector (test_counting.MetricsTests.test_rejects_matrix_instead_of_count_vector) ..
+. ok
+test_scalar_has_documented_validation_error (test_counting.MetricsTests.test_scalar_has_documented_validation_error) ..
+. ok
+test_zero_total_and_fractional_predictions (test_counting.MetricsTests.test_zero_total_and_fractional_predictions) ... 
+ok
+test_probabilities_and_flip_tta_on_synthetic_data_only (test_counting.ModelTests.test_probabilities_and_flip_tta_on_syn
+thetic_data_only) ... ok
+test_small_random_forward_cpu_no_weights_download (test_counting.ModelTests.test_small_random_forward_cpu_no_weights_do
+wnload) ... ok
+test_internal_split_uses_source_masks_and_sorted_paths (test_detection.LoadingTests.test_internal_split_uses_source_mas
+ks_and_sorted_paths) ... ok
+test_official_coco_filename_fallback_sorting_empty_and_xywh (test_detection.LoadingTests.test_official_coco_filename_fa
+llback_sorting_empty_and_xywh) ... ok
+test_official_historical_extents_are_not_expanded (test_detection.LoadingTests.test_official_historical_extents_are_not
+_expanded) ... ok
+test_duplicate_predictions_are_false_positives_and_threshold_is_inclusive (test_detection.LocalizationTests.test_duplic
+ate_predictions_are_false_positives_and_threshold_is_inclusive) ... ok
+test_exact_iou_half_matches_and_no_predictions (test_detection.LocalizationTests.test_exact_iou_half_matches_and_no_pre
+dictions) ... ok
+test_iou_geometry_and_empty_shapes (test_detection.LocalizationTests.test_iou_geometry_and_empty_shapes) ... ok
+test_rejects_truncated_prediction_list (test_detection.LocalizationTests.test_rejects_truncated_prediction_list) ... ok
+test_rejects_wrong_prediction_image_identity (test_detection.LocalizationTests.test_rejects_wrong_prediction_image_iden
+tity) ... ok
+test_second_best_unused_ground_truth_can_match (test_detection.LocalizationTests.test_second_best_unused_ground_truth_c
+an_match) ... ok
+test_empty_and_rgb_masks (test_detection.MaskTests.test_empty_and_rgb_masks) ... ok
+test_gapped_ids_disconnected_parts_and_one_pixel (test_detection.MaskTests.test_gapped_ids_disconnected_parts_and_one_p
+ixel) ... ok
+test_group_assignments_disjoint_and_order_independent (test_detection.MaskTests.test_group_assignments_disjoint_and_ord
+er_independent) ... ok
+test_palette_indices_are_not_palette_colors (test_detection.MaskTests.test_palette_indices_are_not_palette_colors) ... 
+ok
+test_orchard_predict_counts_post_nms_boxes_and_uses_selection (test_detection.PredictionTests.test_orchard_predict_coun
+ts_post_nms_boxes_and_uses_selection) ... ok
+test_run_predictions_forwards_fixed_nms_cpu_and_handles_empty (test_detection.PredictionTests.test_run_predictions_forw
+ards_fixed_nms_cpu_and_handles_empty) ... ok
+test_selection_uses_validation_only_and_minimizes_count_error (test_detection.PredictionTests.test_selection_uses_valid
+ation_only_and_minimizes_count_error) ... ok
+test_write_results_count_metrics_groups_and_examples (test_detection.PredictionTests.test_write_results_count_metrics_g
+roups_and_examples) ... ok
+test_checkpoint_hash_accepts_identical_bytes_rejects_changed_bytes (test_detection.SafeguardTests.test_checkpoint_hash_
+accepts_identical_bytes_rejects_changed_bytes) ... ok
+test_directory_inference_excludes_output_subtree_on_repeated_runs (test_detection.SafeguardTests.test_directory_inferen
+ce_excludes_output_subtree_on_repeated_runs) ... ok
+test_evaluate_accepts_bound_checkpoint_and_warns_for_legacy (test_detection.SafeguardTests.test_evaluate_accepts_bound_
+checkpoint_and_warns_for_legacy) ... ok
+test_evaluate_rejects_wrong_checkpoint_before_model_or_records (test_detection.SafeguardTests.test_evaluate_rejects_wro
+ng_checkpoint_before_model_or_records) ... ok
+test_legacy_hash_warning_and_malformed_hash_rejected (test_detection.SafeguardTests.test_legacy_hash_warning_and_malfor
+med_hash_rejected) ... ok
+test_orchard_filters_all_low_confidence_boxes_from_count_and_output (test_detection.SafeguardTests.test_orchard_filters
+_all_low_confidence_boxes_from_count_and_output) ... ok
+test_orchard_float32_boundary_matches_evaluation_promotion (test_detection.SafeguardTests.test_orchard_float32_boundary
+_matches_evaluation_promotion) ... ok
+test_orchard_rejects_multiclass_and_warns_for_legacy (test_detection.SafeguardTests.test_orchard_rejects_multiclass_and
+_warns_for_legacy) ... ok
+test_orchard_rejects_wrong_checkpoint_before_model_load (test_detection.SafeguardTests.test_orchard_rejects_wrong_check
+point_before_model_load) ... ok
+test_patch_prediction_matches_cpu_autocast_tta_and_float32_probability_contract (test_detection.SafeguardTests.test_pat
+ch_prediction_matches_cpu_autocast_tta_and_float32_probability_contract) ... ok
+test_prediction_arrays_and_report_alignment_are_validated (test_detection.SafeguardTests.test_prediction_arrays_and_rep
+ort_alignment_are_validated) ... ok
+test_single_apple_class_required (test_detection.SafeguardTests.test_single_apple_class_required) ... ok
+
+----------------------------------------------------------------------
+Ran 66 tests in 10.575s
+
+OK

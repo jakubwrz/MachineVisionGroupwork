@@ -1,0 +1,24 @@
+Patch counting: YOLO11n-cls vs ResNet18
+
+Single training run with all settings fixed before training. The decoding method and TTA were selected on the cleaned validation set only and then frozen; the official test set was evaluated once.
+
+Setup
+- Data: the existing cleaning policy (`audit_counting_split_policy.json`) was reused: 64,389 training, 3,381 validation and 2,875 official test images (strict subset: 2,590). All patches were resized to 96x96 squares without cropping.
+- Model: `yolo11n-cls.pt` (ImageNet-pretrained, 1.53M parameters), imgsz 96, 15 epochs, batch 256, AdamW, lr0 5e-4, cosine learning-rate schedule.
+- Augmentation: horizontal/vertical flips and ±20% brightness only. Random cropping (scale=0), RandAugment and random erasing were disabled, because they can cut off or erase apples and invalidate the count label.
+- Differences from ResNet18: no 90° rotation augmentation and no expected-count SmoothL1 auxiliary loss; the checkpoint was selected by validation top-1 accuracy (ResNet18 was selected by validation MAE).
+- Validation selection: rounded-mean decoding + horizontal-flip TTA, validation MAE 0.0497 (ResNet18: 0.0393).
+
+Official test
+
+| Model | MAE ↓ | RMSE ↓ | Exact accuracy | Error ≤1 | Bias | Per-class mean MAE | Strict-subset MAE |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| ResNet18 (baseline) | 0.132 | 0.390 | 87.7% | 99.1% | +0.016 | 0.382 | 0.121 |
+| YOLO11n-cls | 0.161 | 0.431 | 85.1% | 98.8% | +0.030 | 0.655 | 0.151 |
+
+YOLO11n-cls MAE per true count: 0: 0.38, 1: 0.11, 2: 0.26, 3: 0.34, 4: 0.75, 5: 1.50, 6: 1.25. Counts 5 and 6 have only 2 and 4 test images respectively, so these values are unstable.
+Throughput: 571 images/s (ResNet18: 130 images/s). The two were measured differently, so this is only a rough comparison.
+
+Decision: patch counting uses YOLO11n-cls in place of ResNet18 to keep the models consistent, so that both orchard detection and patch counting use the YOLO11 family. ResNet18 is kept as a comparison baseline; as shown in the table, YOLO11n-cls achieves an official-test MAE of 0.161 versus 0.132 for ResNet18.
+
+Outputs: weights models/yolo11n_cls_patch.pt; frozen selection results/patch_yolo11n_cls/selection.json; test metrics results/patch_yolo11n_cls/test_metrics.json (per-image predictions and the training log are in the original experiment folder yolo_cls/).
